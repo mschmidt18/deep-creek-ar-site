@@ -1,11 +1,28 @@
 {
   "counts": {
-    "railey": 524,
-    "redbarn": 81,
-    "taylormade": 360
+    "railey": 533,
+    "redbarn": 84,
+    "taylormade": 352
   },
-  "generatedAt": "2026-10-04T18:09:44.427364+00:00",
+  "generatedAt": "2026-12-31T18:10:31.830466+00:00",
   "properties": [
+    {
+      "accessType": "lakeaccess",
+      "agency": "railey",
+      "baths": 6.5,
+      "beds": 6,
+      "community": "North Camp",
+      "coordSource": "js",
+      "id": "railey-1deerful-retreat",
+      "lat": 39.539219,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/1deerful-retreat",
+      "lon": -79.38956,
+      "name": "1Deerful Retreat",
+      "petFriendly": false,
+      "sleeps": 16,
+      "slug": "1deerful-retreat",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/33f87143-ba55-4cce-a5ec-6d8a43f9a795&settings=default"
+    },
     {
       "accessType": "lakeaccess",
       "agency": "railey",
@@ -26,19 +43,19 @@
     {
       "accessType": "lakeaccess",
       "agency": "railey",
-      "baths": 6.5,
-      "beds": 6,
-      "community": "North Camp",
+      "baths": 4.0,
+      "beds": 5,
+      "community": "Ridge Run",
       "coordSource": "js",
-      "id": "railey-566-fork-run-tbd",
-      "lat": 39.539219,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/566-fork-run-tbd",
-      "lon": -79.38956,
-      "name": "566 Fork Run - TBD",
+      "id": "railey-3-little-bears-0",
+      "lat": 39.544738,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/3-little-bears-0",
+      "lon": -79.380825,
+      "name": "3 Little Bears",
       "petFriendly": false,
       "sleeps": 10,
-      "slug": "566-fork-run-tbd",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/328dea24-9a7d-4a33-9b02-fd8022fd7e88&settings=default"
+      "slug": "3-little-bears-0",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e8b46ca4-6e12-4bf5-9dea-e23164b73e30&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -55,7 +72,7 @@
       "petFriendly": true,
       "sleeps": 10,
       "slug": "aah-chalet",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d1c28169-925b-46f2-b1f2-92cb8f5b92fe&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9c77696f-bbda-4c95-8a60-eeb42f12066d&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -72,7 +89,7 @@
       "petFriendly": true,
       "sleeps": 16,
       "slug": "abbots-bliss",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8d762d2f-8ef0-4bdc-9d96-462e9d79fa7f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d70a23fd-65e9-42b8-9157-efc393620518&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -89,7 +106,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "about-time",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4d43ae32-45a4-47d2-9915-9216f9c06261&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/42102d33-791c-4cee-95fb-0952b9caefd0&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -106,7 +123,7 @@
       "petFriendly": false,
       "sleeps": 25,
       "slug": "absolute-delight",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e0379bf3-a620-4782-b456-0c155edeb338&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c9eb1d15-b71e-4408-85e9-faf72b24f2fe&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -123,7 +140,7 @@
       "petFriendly": true,
       "sleeps": 20,
       "slug": "absolutely-shore",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1574edeb-eadd-4039-ad43-21a71adfcad2&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/548adfcd-9d77-4c3e-a311-7f0aca5d819a&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -174,7 +191,7 @@
       "petFriendly": true,
       "sleeps": 10,
       "slug": "acorn-hill",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8db53c6f-c03e-428f-bf61-235edaa6ecb3&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/28de8406-219e-495a-8930-faba8df89d9b&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -225,7 +242,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "adventures-paradise",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bfdff379-3e46-4f05-957b-c5c3fae7f1fc&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b661e457-3f76-4a19-9b48-bcccdc0de05e&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -242,7 +259,24 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "afterglow",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ebb2c9f5-6ee4-45b0-9d3e-9a2ea332925b&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/fdcba887-8388-4073-85c3-a507f27bcc4c&settings=default"
+    },
+    {
+      "accessType": "lakeaccess",
+      "agency": "railey",
+      "baths": 6.5,
+      "beds": 6,
+      "community": "Lodestone Village",
+      "coordSource": "js",
+      "id": "railey-albatross",
+      "lat": 39.532187,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/albatross",
+      "lon": -79.37795,
+      "name": "Albatross",
+      "petFriendly": false,
+      "sleeps": 15,
+      "slug": "albatross",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/5a0dbb43-379c-4289-89b9-21a8896b98a4&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -259,7 +293,7 @@
       "petFriendly": true,
       "sleeps": 14,
       "slug": "all",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/786474a9-5144-433f-b31d-2cc105b62467&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/44a1a23e-b846-456e-8d6a-9fc9dbc8ad29&settings=default"
     },
     {
       "accessType": "other",
@@ -276,7 +310,7 @@
       "petFriendly": true,
       "sleeps": 8,
       "slug": "all-spruced",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c6b99454-a9fb-47c1-93ea-84cd13a406d4&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ccbddf6f-c356-47b8-8f2c-3d6cd094a63c&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -293,24 +327,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "all-time",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f2e4033a-2f32-4818-9d38-0f242781bd38&settings=default"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "railey",
-      "baths": 6.5,
-      "beds": 6,
-      "community": "Lodestone Village",
-      "coordSource": "js",
-      "id": "railey-all-time-0",
-      "lat": 39.532187,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/all-time-0",
-      "lon": -79.37795,
-      "name": "All The Time",
-      "petFriendly": false,
-      "sleeps": 15,
-      "slug": "all-time-0",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3786e7f5-0106-402b-aee5-6a4b4a4b8720&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d448349f-eec4-4461-8ee1-fd0573be5856&settings=default"
     },
     {
       "accessType": "other",
@@ -327,7 +344,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "almost-heaven-0",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/599706fe-e36b-4752-a138-e5900cde18ea&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c64ea599-f1a3-443f-ab9a-fc33699d92de&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -378,7 +395,7 @@
       "petFriendly": false,
       "sleeps": 11,
       "slug": "alpine-retreat",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/2b034a84-17b2-4d24-973f-c5f787737921&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4c5307c0-347a-4d8e-90a7-990447fbbeae&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -446,7 +463,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "altitude-adjustment",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d62d6168-c413-420f-9b40-376e916a0610&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/db0d9aec-8d84-46d9-8785-3c2cede356e4&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -463,7 +480,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "always-season",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/66d35a55-3d61-4b39-a8d9-cc2737d0f9e6&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/dc323fb5-b80f-421e-8be7-063eaf6fa2d6&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -497,7 +514,7 @@
       "petFriendly": false,
       "sleeps": 26,
       "slug": "american-eagle-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/02732924-5b55-4983-8467-ce2ad5667391&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a7ad2401-6f58-4db2-88fb-a2ebf5dd43a8&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -519,23 +536,6 @@
     {
       "accessType": "lakefront",
       "agency": "railey",
-      "baths": 3.0,
-      "beds": 4,
-      "community": "Stockslager",
-      "coordSource": "js",
-      "id": "railey-anglers-cove",
-      "lat": 39.518053,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/anglers-cove",
-      "lon": -79.376144,
-      "name": "Angler's Cove",
-      "petFriendly": false,
-      "sleeps": 8,
-      "slug": "anglers-cove",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/5b5d7b03-3a4a-4d63-96f5-3d25b1e2f5aa&settings=default"
-    },
-    {
-      "accessType": "lakefront",
-      "agency": "railey",
       "baths": 4.0,
       "beds": 4,
       "community": "Rock Lodge Rd.",
@@ -549,6 +549,23 @@
       "sleeps": 12,
       "slug": "apache-green",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e2d5d733-eb93-412d-9e78-e6aca3d61044&settings=default"
+    },
+    {
+      "accessType": "lakeaccess",
+      "agency": "railey",
+      "baths": 3.5,
+      "beds": 4,
+      "community": "North Camp",
+      "coordSource": "js",
+      "id": "railey-appalachian-mountain-underground",
+      "lat": 39.543884,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/appalachian-mountain-underground",
+      "lon": -79.383715,
+      "name": "Appalachian Mountain Underground",
+      "petFriendly": false,
+      "sleeps": 10,
+      "slug": "appalachian-mountain-underground",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f965dff2-169a-47dd-89e3-f208272df29c&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -616,7 +633,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "apres-ski",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/7f0e3a45-f2c8-42d8-a35d-8ff0c37429a3&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/27ea0af4-18f2-43a0-9979-59a65ee71f16&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -650,7 +667,24 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "arcadia",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bb849250-b4a3-4366-ba4b-c1775ce72cb1&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f4820e93-db47-4c21-a7cb-59a3b577e5e6&settings=default"
+    },
+    {
+      "accessType": "lakeaccess",
+      "agency": "railey",
+      "baths": 3.5,
+      "beds": 5,
+      "community": "DC Highlands",
+      "coordSource": "js",
+      "id": "railey-are-we-bear-yet",
+      "lat": 39.533069,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/are-we-bear-yet",
+      "lon": -79.359686,
+      "name": "Are We Bear Yet",
+      "petFriendly": true,
+      "sleeps": 14,
+      "slug": "are-we-bear-yet",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c157c561-4cf1-40c7-b59b-4f214c887208&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -684,7 +718,7 @@
       "petFriendly": false,
       "sleeps": 20,
       "slug": "aspen-summit",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a78f413d-e1b4-436c-99b6-039aa7a9dbbc&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b187d545-0813-4ab9-8461-d5cc13a265bb&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -718,7 +752,7 @@
       "petFriendly": false,
       "sleeps": 24,
       "slug": "awesome-view",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/90a0542c-5c3e-497d-859c-28ffba53036d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/2c054bfa-aa78-4275-8b18-525079ff0e52&settings=default"
     },
     {
       "accessType": "other",
@@ -769,7 +803,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "b-creekside",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/917c70fe-d514-4e97-804a-999e679fd099&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b23a7420-a7b1-4cf4-808a-a5ae21efc1a6&settings=default"
     },
     {
       "accessType": "other",
@@ -786,7 +820,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "ballers-bungalow",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f4bf662a-6cb4-48ed-bd1e-ca2f498b089d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/72151f6a-fd0a-4bae-a94d-a3f179081ffb&settings=default"
     },
     {
       "accessType": "other",
@@ -803,7 +837,7 @@
       "petFriendly": false,
       "sleeps": 4,
       "slug": "basic-bliss",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/aa3d253f-fbad-4d5e-bcbe-630d91713c6f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/12c9a34d-d365-4699-83f7-5d2bc09be606&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -820,7 +854,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "be-still-retreat",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1cec3fc2-0386-4f3b-9d59-832982b12fd3&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f626973d-2ff7-4102-a3e2-2caa51fd040b&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -837,7 +871,7 @@
       "petFriendly": false,
       "sleeps": 16,
       "slug": "bear-and-grin-inn",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/64bc6e24-190a-438c-871d-9b068d3ecff3&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b06ddf7a-5f3a-4289-9ef2-7fbc54b5526c&settings=default"
     },
     {
       "accessType": "other",
@@ -888,7 +922,7 @@
       "petFriendly": true,
       "sleeps": 14,
       "slug": "bear-creek-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1847d0d1-9f04-418d-b479-51ce66862b16&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/47052090-562d-42a7-a13a-18744d03cf37&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -922,7 +956,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "bear-foot",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4fe7f807-5df4-46a7-88c9-15749e624478&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/34dde58a-31fe-467e-a331-6e509bbaba7a&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -939,7 +973,24 @@
       "petFriendly": false,
       "sleeps": 15,
       "slug": "bear-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/98a70b1a-94d2-4f49-b7a0-8be95dce47b6&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/20af98ba-435b-4638-aa72-0bf48bbb63d0&settings=default"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "railey",
+      "baths": 8.5,
+      "beds": 6,
+      "community": "Turkey Neck",
+      "coordSource": "js",
+      "id": "railey-bear-me",
+      "lat": 39.464709,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/bear-me",
+      "lon": -79.280823,
+      "name": "Bear With Me",
+      "petFriendly": false,
+      "sleeps": 14,
+      "slug": "bear-me",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d203e7f0-500b-4900-bff0-81e82e9a87c0&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -1007,7 +1058,7 @@
       "petFriendly": true,
       "sleeps": 8,
       "slug": "bear-tracks",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e76c5a22-4f96-4e81-a7f2-112ce95bcd34&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6dcf86d1-2751-44ac-99c6-1f579548e60c&settings=default"
     },
     {
       "accessType": "other",
@@ -1024,7 +1075,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "bear-wisperer",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/0d52e031-3711-4b36-a274-5a69e05caae1&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bc928353-1c8c-442f-bf2e-b221d7205773&settings=default"
     },
     {
       "accessType": "other",
@@ -1039,7 +1090,7 @@
       "lon": -79.37054,
       "name": "Bearadise",
       "petFriendly": false,
-      "sleeps": 14,
+      "sleeps": 16,
       "slug": "bearadise",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d9b27610-c573-4cf1-902e-0a0a5681c819&settings=default"
     },
@@ -1058,7 +1109,7 @@
       "petFriendly": true,
       "sleeps": 16,
       "slug": "beary-fine-resort",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/661f6dc5-b41d-4197-b24d-3410266bc38e&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/5b74ce4f-6800-4b2b-aa45-a3926fe7f217&settings=default"
     },
     {
       "accessType": "other",
@@ -1112,6 +1163,23 @@
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e10a9364-ff03-4072-b385-c2d8a82255c1&settings=default"
     },
     {
+      "accessType": "other",
+      "agency": "railey",
+      "baths": 2.5,
+      "beds": 3,
+      "community": "Lake Shore Dr.",
+      "coordSource": "js",
+      "id": "railey-between-boulders",
+      "lat": 39.525032,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/between-boulders",
+      "lon": -79.349265,
+      "name": "Between the Boulders",
+      "petFriendly": false,
+      "sleeps": 8,
+      "slug": "between-boulders",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e5640541-a9c1-4b41-9bd3-d9d5f5d250a9&settings=default"
+    },
+    {
       "accessType": "lakeaccess",
       "agency": "railey",
       "baths": 3.0,
@@ -1143,7 +1211,7 @@
       "petFriendly": false,
       "sleeps": 20,
       "slug": "beyond-bliss",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/67ce35c1-47bb-4eef-b473-1ba2d4920bcc&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/0c0a8e48-e31e-4538-851f-3207b6b5917f&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -1160,7 +1228,7 @@
       "petFriendly": false,
       "sleeps": 20,
       "slug": "beyond-dream",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/60481071-d375-4bff-b750-bb9555b81497&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/34bdd99d-6da3-4f0a-b5de-ecb4d7e002cb&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -1177,7 +1245,7 @@
       "petFriendly": false,
       "sleeps": 18,
       "slug": "birdies-boats-bobbers",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9462dfcd-8a61-47f0-b3e2-ffd1d12043b7&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bff32258-9b15-4854-8b1b-9f4ed8687074&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -1194,7 +1262,7 @@
       "petFriendly": true,
       "sleeps": 8,
       "slug": "black-bear-cove",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/53f686c9-c809-44a4-bb19-3a2df7a9ac4d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9aefafe9-14d2-4a05-aa1c-d9ae6562cb97&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -1279,7 +1347,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "blue-footed-booby",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ec46a877-1954-47f9-bc19-16874bc97d5c&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9f436ce5-f41b-4200-95d0-1af3ef4749c8&settings=default"
     },
     {
       "accessType": "other",
@@ -1381,7 +1449,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "blue-waters",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/32cf8c98-6e2f-4565-8ab2-837d3c11d13f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e4653e6e-43eb-4a68-b153-7192c59dbc14&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -1466,7 +1534,7 @@
       "petFriendly": true,
       "sleeps": 18,
       "slug": "boulder-creek-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/13d340a9-390f-489c-98e0-1b0e47da61dc&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c1072fc5-8435-4111-b3b2-2555e5d17521&settings=default"
     },
     {
       "accessType": "other",
@@ -1568,7 +1636,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "breeze-alley",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c3c533d8-741c-4e56-b598-6f37ecd4f703&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4ddb835e-8f99-4ae1-b779-312b1ea08bbb&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -1772,7 +1840,7 @@
       "petFriendly": true,
       "sleeps": 20,
       "slug": "carmel-cove",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/39bde3a0-6d98-480b-b9ea-492733e384e0&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9727c087-f4e7-45a3-8411-c604b87a3c8a&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -1804,7 +1872,7 @@
       "lon": -79.33482,
       "name": "Casa Montes",
       "petFriendly": false,
-      "sleeps": 12,
+      "sleeps": 10,
       "slug": "casa-montes",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b396b538-c38e-4b65-82ca-540878bade4a&settings=default"
     },
@@ -1823,7 +1891,7 @@
       "petFriendly": false,
       "sleeps": 6,
       "slug": "casa-olive",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c97cd0ec-d778-4536-9e3c-00c9ca915475&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3ccf4eec-e54a-4731-854b-9f83ce779880&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -1874,7 +1942,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "castle-lake",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/cfcab3ae-8578-430c-a62a-618122f28b21&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/987fe1fd-772b-4fc0-95e1-c7365c4a124e&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -1926,6 +1994,23 @@
       "sleeps": 14,
       "slug": "cedar-shores-villa-02",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a9959075-da19-47ba-a983-30307a9f41a8&settings=default"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "railey",
+      "baths": 4.0,
+      "beds": 5,
+      "community": "Cedar Shores",
+      "coordSource": "js",
+      "id": "railey-cedar-shores-villa-03-get-cili",
+      "lat": 39.5485,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/cedar-shores-villa-03-get-cili",
+      "lon": -79.352947,
+      "name": "Cedar Shores Villa #03 - Get Cili",
+      "petFriendly": false,
+      "sleeps": 13,
+      "slug": "cedar-shores-villa-03-get-cili",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e6d15693-0ecd-4e2d-8151-01e15bd7880c&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -2027,24 +2112,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "chalet-alpenglow",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/41b1c26c-7b0d-4555-a438-1f71f703fda6&settings=default"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "railey",
-      "baths": 3.0,
-      "beds": 3,
-      "community": "Lake Pointe",
-      "coordSource": "js",
-      "id": "railey-chalet-lake",
-      "lat": 39.557369,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/chalet-lake",
-      "lon": -79.359862,
-      "name": "Chalet By The Lake",
-      "petFriendly": false,
-      "sleeps": 8,
-      "slug": "chalet-lake",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3d9ead16-9d4c-42c7-ac57-46717b0a203c&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c5e20b60-1866-4fdc-b182-ad38f4e9a12d&settings=default"
     },
     {
       "accessType": "other",
@@ -2180,7 +2248,7 @@
       "petFriendly": false,
       "sleeps": 16,
       "slug": "chubby-squirrel",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/79307d23-8906-473e-81f7-351d05e24ca4&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/78f1e27c-e189-4fa8-9a7e-66648742e9f9&settings=default"
     },
     {
       "accessType": "other",
@@ -2228,10 +2296,10 @@
       "listingURL": "https://www.deepcreek.com/vacation-rentals/cork-and-cozy",
       "lon": -79.321001,
       "name": "Cork and Cozy",
-      "petFriendly": true,
+      "petFriendly": false,
       "sleeps": 10,
       "slug": "cork-and-cozy",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8d31b4b8-4dcc-4517-bbb2-a909f4ee1720&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d4d62439-5109-464e-b0d2-ad3614bb5aaa&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -2248,7 +2316,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "corks-away",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/39c9e7ee-1f74-4eb1-ad64-0b9205b6c11e&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/46134c5b-2c8d-4113-b170-45c1d294ebcb&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -2299,7 +2367,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "cozy-cabin",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8862b4c3-a008-4057-a259-04e17b341d66&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1a9f6644-95b9-41b9-8a0e-5d25799ddb39&settings=default"
     },
     {
       "accessType": "other",
@@ -2350,7 +2418,7 @@
       "petFriendly": true,
       "sleeps": 4,
       "slug": "cozy-cub-cabin",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a7223659-1643-4032-91c9-dd359c6b60a3&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6a997413-5bb7-439e-9f4a-291129b48e33&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -2367,7 +2435,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "cozy-perch",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/cd11f297-bfb0-4b30-b274-6fcac7d8355d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/2da3a340-ba44-435b-b36f-331498353bdc&settings=default"
     },
     {
       "accessType": "other",
@@ -2401,7 +2469,7 @@
       "petFriendly": true,
       "sleeps": 20,
       "slug": "crooked-oak-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/461e0cea-f05b-48d6-9527-5abf2129a13c&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ea655f82-fc83-48f9-9c63-f2b6252a567e&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -2452,7 +2520,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "crows-nest",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/55e237a0-5a87-4c7c-849a-bb59129e87be&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/cda43b78-d186-417c-95fa-cdcc92b6baf3&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -2469,7 +2537,7 @@
       "petFriendly": true,
       "sleeps": 18,
       "slug": "cut-above",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a73013b2-d948-4d26-808a-de9777792283&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/68fd2fd1-9073-487f-911b-85b4c7310581&settings=default"
     },
     {
       "accessType": "other",
@@ -2503,7 +2571,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "dc-love-shack",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/78edefac-821b-41a9-966d-7f05b76d4b9e&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bd5fe5f6-c7b2-440c-a041-62b6d4f7eb84&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -2588,7 +2656,7 @@
       "petFriendly": true,
       "sleeps": 10,
       "slug": "deep-creek-shangri-la",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e80deefc-2d1a-406d-b600-4cf1f40d35bb&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/55782833-97cd-4001-bba4-f3fbce8e75f7&settings=default"
     },
     {
       "accessType": "other",
@@ -2605,7 +2673,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "deep-creek-time",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/479715e1-0a24-4b24-9586-ef9329f7c2c7&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4b820786-08e1-4e46-b8c4-57f86b4e28bc&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -2659,6 +2727,23 @@
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/7a48e800-100d-48cd-a032-bc8829c6b32d&settings=default"
     },
     {
+      "accessType": "lakeaccess",
+      "agency": "railey",
+      "baths": 3.5,
+      "beds": 2,
+      "community": "Deep Creek Villages",
+      "coordSource": "js",
+      "id": "railey-deep-creek-village-31",
+      "lat": 39.557674,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/deep-creek-village-31",
+      "lon": -79.359294,
+      "name": "Deep Creek Village #31",
+      "petFriendly": false,
+      "sleeps": 8,
+      "slug": "deep-creek-village-31",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4d474103-9b07-42e6-8a4f-efe5f3fa9e5d&settings=default"
+    },
+    {
       "accessType": "lakefront",
       "agency": "railey",
       "baths": 3.5,
@@ -2690,7 +2775,7 @@
       "petFriendly": false,
       "sleeps": 6,
       "slug": "deep-creek-village-36",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/7d12b03a-858c-4eef-ae4f-e5b1d7676ecb&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6ee4fe46-ebab-483e-b2da-f23b8ac82bc5&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -2758,7 +2843,7 @@
       "petFriendly": true,
       "sleeps": 16,
       "slug": "discover-serendipity",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/dd0053a2-2601-47d1-8173-9fb2a57d4683&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/7e1b8014-0c5d-4e57-8547-71b4e6aab578&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -2775,7 +2860,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "district-creek",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d8658ffd-555f-49ae-a9c5-4bb5cd835722&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/7e1da359-4eaf-4739-bde0-717e9122a3cb&settings=default"
     },
     {
       "accessType": "other",
@@ -2962,7 +3047,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "eagle-cove",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/dc9cf9c1-cfd9-40f3-970f-c39669400099&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/5424ff5f-276f-4807-bf50-697cecc63e28&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -2996,7 +3081,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "edelweiss",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1869f0f9-6e53-4c82-9bbe-5b67147f0d32&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6bf61694-b4f2-4ccf-8fb8-ffbae7765249&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -3013,7 +3098,7 @@
       "petFriendly": true,
       "sleeps": 20,
       "slug": "edgewater-escape",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/43fda578-84b6-47c9-a83d-1e4a2d49fd09&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/93ace66b-5f59-4cfb-840b-5e6a838b67b5&settings=default"
     },
     {
       "accessType": "other",
@@ -3047,7 +3132,24 @@
       "petFriendly": false,
       "sleeps": 22,
       "slug": "enchanted-lakefront",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/fb0d7df4-4b7a-4a38-a84c-2b37a86a00a2&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/43785ae9-56fb-4189-8371-9329fca9359b&settings=default"
+    },
+    {
+      "accessType": "lakeaccess",
+      "agency": "railey",
+      "baths": 4.0,
+      "beds": 5,
+      "community": "Waterfront Greens",
+      "coordSource": "js",
+      "id": "railey-endless-horizons",
+      "lat": 39.512763,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/endless-horizons",
+      "lon": -79.274617,
+      "name": "Endless Horizons",
+      "petFriendly": true,
+      "sleeps": 12,
+      "slug": "endless-horizons",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/cd4f1a5f-30fa-4fbe-89a0-3b76d7fd981d&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3081,7 +3183,24 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "eventide",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1d30df8c-5e87-447c-8c3a-2a49e24165bf&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/048e9a64-fd8e-4720-ba01-b60c4000c147&settings=default"
+    },
+    {
+      "accessType": "lakeaccess",
+      "agency": "railey",
+      "baths": 3.0,
+      "beds": 3,
+      "community": "Villages of Wisp",
+      "coordSource": "js",
+      "id": "railey-evergreen-retreat",
+      "lat": 39.549653,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/evergreen-retreat",
+      "lon": -79.361564,
+      "name": "Evergreen Retreat",
+      "petFriendly": false,
+      "sleeps": 8,
+      "slug": "evergreen-retreat",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ffd71611-a3ae-46f3-8cc7-985dd47101cd&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3098,7 +3217,7 @@
       "petFriendly": false,
       "sleeps": 20,
       "slug": "exceeding-expectations",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1c06c8d5-6361-4bcc-ba9c-a38677d34220&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/65022774-31be-40e1-8ca4-935d962f46fa&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -3203,6 +3322,23 @@
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/7631893c-9268-4d44-b882-5060ce40fb56&settings=default"
     },
     {
+      "accessType": "other",
+      "agency": "railey",
+      "baths": 4.5,
+      "beds": 4,
+      "community": "Sandy Shores",
+      "coordSource": "js",
+      "id": "railey-fern-haven",
+      "lat": 39.527099,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/fern-haven",
+      "lon": -79.364374,
+      "name": "Fern Haven",
+      "petFriendly": false,
+      "sleeps": 11,
+      "slug": "fern-haven",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d0a558ab-0787-4ac9-83ff-7492045eb1e9&settings=default"
+    },
+    {
       "accessType": "lakefront",
       "agency": "railey",
       "baths": 2.5,
@@ -3268,7 +3404,7 @@
       "petFriendly": false,
       "sleeps": 16,
       "slug": "field-gold",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/5a64329d-c54f-4c98-b636-16030bdb485f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/12c45207-ad86-4693-945f-765b4baba487&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -3302,7 +3438,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "firefly-cove",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/64eecb61-5081-4278-abc7-886680a4c6a8&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6a719b6f-88ba-48ea-9a46-dd9083ec46c9&settings=default"
     },
     {
       "accessType": "other",
@@ -3353,7 +3489,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "fireside-friends",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/51d5db88-5de3-4d4d-88f1-989752365171&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ae13301f-1a86-45a5-a6f0-e9cef7075861&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3438,7 +3574,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "gather-inn",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/991af5fb-852e-4573-83ef-674fd3b26238&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/160da95f-ae7e-48cf-8646-d200651514c2&settings=default"
     },
     {
       "accessType": "other",
@@ -3456,23 +3592,6 @@
       "sleeps": 14,
       "slug": "gathern-getaway",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e7f3eb0d-9fb2-4f36-a81e-cf33d6046c42&settings=default"
-    },
-    {
-      "accessType": "lakefront",
-      "agency": "railey",
-      "baths": 4.0,
-      "beds": 5,
-      "community": "Cedar Shores",
-      "coordSource": "js",
-      "id": "railey-get-cili",
-      "lat": 39.5485,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/get-cili",
-      "lon": -79.352947,
-      "name": "Get Cili",
-      "petFriendly": false,
-      "sleeps": 13,
-      "slug": "get-cili",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e6d15693-0ecd-4e2d-8151-01e15bd7880c&settings=default"
     },
     {
       "accessType": "other",
@@ -3506,7 +3625,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "ginseng-getaway",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/63ebb75c-d3d0-4e2b-b6d2-63e89006ee1a&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/cd64e2df-c4b3-48ed-8505-029bfe74b5f7&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3523,7 +3642,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "glen-woods",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/63c690f0-9a8d-4aa6-9df1-c0bd5d2c6f33&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ad86a45b-a2f2-4333-95d4-377852d8d0e9&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -3557,7 +3676,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "good-vibrations",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/fba94477-2896-4f29-ae2a-cfdffc0abcfe&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/51a964ad-cee7-4344-9847-fed291426058&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -3608,7 +3727,7 @@
       "petFriendly": false,
       "sleeps": 28,
       "slug": "grandview-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/fb2841f7-fd6c-40fd-abb7-ff8cedf6f81e&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/133db317-3f71-4e1f-a855-0ff31ba83847&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3625,7 +3744,7 @@
       "petFriendly": false,
       "sleeps": 16,
       "slug": "great-escape-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6251cbd4-d02d-449e-bb50-7da40eb01f11&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a16aef88-dd62-47a6-ab1c-707956014ab4&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3642,7 +3761,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "great-expectations",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/de605373-450a-4597-902a-75f3a859458c&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c2d48b29-aad0-413b-9a68-15997243f357&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -3674,7 +3793,7 @@
       "lon": -79.35441,
       "name": "Grey Haven",
       "petFriendly": false,
-      "sleeps": 16,
+      "sleeps": 18,
       "slug": "grey-haven",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/cb4113dd-1e86-42bc-833e-564ed0eb76fd&settings=default"
     },
@@ -3693,7 +3812,7 @@
       "petFriendly": true,
       "sleeps": 6,
       "slug": "grizzly-den",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/2d27fd9a-43b6-4dd4-be6a-1321ab772c11&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/12136eca-f873-4e6a-97ee-bc0bf2525800&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3710,7 +3829,7 @@
       "petFriendly": true,
       "sleeps": 10,
       "slug": "grossis-geschenk",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3eaf6ab6-ab1a-4e79-845a-01cbf63b5696&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1f167fce-aefc-4d98-af6f-6016109b144f&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3744,7 +3863,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "happy-hourssshideaway",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/0013a73f-55db-4e35-8d83-154d08f2ba54&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/eceaaa0c-6828-47eb-81cf-5cb12b67f0ed&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3761,7 +3880,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "happy-ours",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/fb513ff1-3d2e-4e0d-9399-468cbb886ef1&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1a00e8de-65a5-48ab-8246-e0a7a44298b0&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -3829,7 +3948,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "heavenly-haven",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ebdaf1a5-000d-4761-87e6-7301ac3fcd11&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/284ac824-c627-46a9-81f6-c96fc6782254&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3948,7 +4067,7 @@
       "petFriendly": true,
       "sleeps": 10,
       "slug": "hilltop-haven",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e5df7610-68e8-4810-9df0-3289495320a5&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c2b1995f-fdf2-4006-93d7-6d3a7dbaa4aa&settings=default"
     },
     {
       "accessType": "other",
@@ -3982,7 +4101,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "home-away-home",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/375cb81e-41e7-4060-83dc-3ff6b5b0a624&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f78e2fc4-40d0-40d2-b4f7-2867dfa0ba29&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -3999,7 +4118,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "home-sweet-home",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f6a10e24-0436-4b4b-b5a5-6ae4cd91699d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b570ba14-110a-44a5-a410-95901731821c&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -4149,7 +4268,7 @@
       "listingURL": "https://www.deepcreek.com/vacation-rentals/hygge-chalet",
       "lon": -79.37215,
       "name": "The Hygge Chalet",
-      "petFriendly": false,
+      "petFriendly": true,
       "sleeps": 12,
       "slug": "hygge-chalet",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a6fee172-b260-40b1-969d-4fa4357c2bf0&settings=default"
@@ -4220,7 +4339,7 @@
       "petFriendly": true,
       "sleeps": 8,
       "slug": "johnsons-creek-cabin",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/82a57a19-20a8-4108-a655-efe6de253b87&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/49c88b40-e78d-4793-8e26-024fc78d3191&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4271,7 +4390,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "kathleens-crossing",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/00c766bc-a73f-413a-8171-c28a791bdb3c&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f403c504-a0d3-4557-85de-c82a2ae25869&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4322,7 +4441,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "knee-deep-retreat",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/15a14a5e-e566-4528-bae8-ee827999caf5&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a3b629c0-59a1-4257-9b45-365d022441da&settings=default"
     },
     {
       "accessType": "other",
@@ -4356,7 +4475,7 @@
       "petFriendly": false,
       "sleeps": 6,
       "slug": "knotty-n-nice",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/158535df-5ebc-456b-bf1f-c540bb3ebe90&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4f337586-bdf5-4b79-8b32-27407eaa5bc6&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -4424,24 +4543,7 @@
       "petFriendly": true,
       "sleeps": 16,
       "slug": "lake-country",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/aea4f3dc-b825-450f-bb32-6f8061a888ff&settings=default"
-    },
-    {
-      "accessType": "lakefront",
-      "agency": "railey",
-      "baths": 3.0,
-      "beds": 3,
-      "community": "Harvey's Peninsula",
-      "coordSource": "js",
-      "id": "railey-lake-effect",
-      "lat": 39.500215,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/lake-effect",
-      "lon": -79.273372,
-      "name": "Lake Effect",
-      "petFriendly": true,
-      "sleeps": 10,
-      "slug": "lake-effect",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/859ff864-559d-4507-9394-f9a2e8c01d77&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/31b86dde-df9b-42d1-bb4e-fa2e87533f6b&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4458,7 +4560,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "lake-escape-0",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/05860082-7d0c-4441-9c72-c7db2befb9a8&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a6ea38a6-da76-4180-a9ee-61f8d18ee9c8&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4492,24 +4594,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "lake-n-logs",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4f026da6-3cb7-451e-b1ad-8605d508d063&settings=default"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "railey",
-      "baths": 3.0,
-      "beds": 5,
-      "community": "The Pinnacle",
-      "coordSource": "js",
-      "id": "railey-lake-peek-lodge",
-      "lat": 39.506,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/lake-peek-lodge",
-      "lon": -79.305107,
-      "name": "Lake Peek Lodge",
-      "petFriendly": false,
-      "sleeps": 12,
-      "slug": "lake-peek-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/60d8fe64-41b6-44b4-a80d-26d0eb6bef9b&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d10f1ff7-bf68-40d6-a268-eb9bdb0842cf&settings=default"
     },
     {
       "accessType": "other",
@@ -4594,7 +4679,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "lake-shore-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1232e254-6418-4256-aea6-a452498421e8&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/dc8db722-fbdb-4e5c-aa08-9035822a1d2c&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4611,7 +4696,7 @@
       "petFriendly": false,
       "sleeps": 13,
       "slug": "lake-side-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/0916bd48-c856-4b70-bf6a-3e6c717d108d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/7c82c29f-b23a-4c4c-888e-5d1be6789a97&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4645,7 +4730,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "lake-view",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/5b2fcd26-0b31-479a-bebe-a0e7b545c43d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a90a9df0-08be-41a9-a201-dab9d97b79b5&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -4747,7 +4832,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "lakefront-retreat",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1c335918-489c-4843-b524-bb83f97f619e&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e6bf0414-414e-4aa9-b170-75d95fe34077&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4764,7 +4849,7 @@
       "petFriendly": true,
       "sleeps": 22,
       "slug": "lakehouse",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/83bec83e-3a3f-4578-8a32-787c18df76b1&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/93b6fd60-824d-4283-b697-bf208435ece3&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4781,7 +4866,7 @@
       "petFriendly": false,
       "sleeps": 20,
       "slug": "lakes-edge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/31367c98-5616-47f4-935e-0f43561a2b29&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/28c05693-a81d-4025-a3c5-10f310fdcd98&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4798,7 +4883,7 @@
       "petFriendly": false,
       "sleeps": 22,
       "slug": "lakes-end",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8758e109-c56b-46a4-9dc0-79fcfd4088ac&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ff6c0860-99ef-4c81-9da5-70c9a779491c&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4815,7 +4900,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "lakes-limit",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a3d90931-6656-45f9-98fc-05f72e88511b&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3ac20b61-1c28-4e11-9ad7-9c785eecdbae&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4837,7 +4922,7 @@
     {
       "accessType": "lakeaccess",
       "agency": "railey",
-      "baths": 4.0,
+      "baths": 5.0,
       "beds": 5,
       "community": "Heron Cove",
       "coordSource": "js",
@@ -4849,7 +4934,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "lakeside-landing",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8ff18748-12c1-4c15-9e6c-466f68aaacfa&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/058925eb-adc5-4224-9136-462fac2c7832&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -4951,7 +5036,7 @@
       "petFriendly": true,
       "sleeps": 20,
       "slug": "lazy-creek",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/551ff49e-a13f-4ac8-9e5a-d7f007d3fc2f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6961810c-2df9-47d3-b030-c0cb0b8aaca7&settings=default"
     },
     {
       "accessType": "other",
@@ -4985,7 +5070,7 @@
       "petFriendly": false,
       "sleeps": 23,
       "slug": "let-good-times-roll",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/52573fe6-dce4-4103-a072-026a135b4463&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/cb32fb38-88fb-41f4-b3d1-47f4791ed441&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -5019,7 +5104,7 @@
       "petFriendly": false,
       "sleeps": 9,
       "slug": "lighthearted-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4b103db8-7ed6-4bd6-8716-b220e1a233ac&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/70a50573-e741-4e31-81ad-3daddee8152c&settings=default"
     },
     {
       "accessType": "other",
@@ -5206,7 +5291,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "lost-bearadise",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e251768d-2596-483f-87c6-db052d4f47f8&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d21f7f2e-05ec-4234-802b-06ab77c61622&settings=default"
     },
     {
       "accessType": "other",
@@ -5240,7 +5325,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "lucky-stars",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ee4c8354-e695-4c87-834b-f532cfacb3e9&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/163a9c22-4c5f-46be-b2a1-2dd18b767c85&settings=default"
     },
     {
       "accessType": "other",
@@ -5279,7 +5364,7 @@
     {
       "accessType": "lakefront",
       "agency": "railey",
-      "baths": 4.5,
+      "baths": 5.5,
       "beds": 5,
       "community": "Penelacres",
       "coordSource": "js",
@@ -5291,7 +5376,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "magnificent-view-point",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/027f360e-33bf-4ffb-b615-84b82fe6f73d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/eb97291e-51e4-449e-8cc0-0336b06de957&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -5376,7 +5461,7 @@
       "petFriendly": true,
       "sleeps": 10,
       "slug": "meadow-ridge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/2752daf2-b592-48e3-a8e1-e102e2718ed1&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a49c44cc-fad6-4b74-a36f-46b3adbd7972&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -5546,7 +5631,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "moondancer",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/07ae6ce9-88b5-499a-8a0e-519ca111832f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f161e6e2-c6f5-4674-9182-486e82b62506&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -5614,7 +5699,7 @@
       "petFriendly": true,
       "sleeps": 13,
       "slug": "mount-lakemore",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b0554954-62e4-477d-bfd0-0a96c24c2556&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8456c7e9-1893-4b4b-965a-83218479ff53&settings=default"
     },
     {
       "accessType": "other",
@@ -5648,7 +5733,7 @@
       "petFriendly": true,
       "sleeps": 14,
       "slug": "mountain-breeze",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e24f0477-3e35-4efc-8520-068d50e0cc5c&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8afe5e65-8c14-44bc-91a5-99d60f7c6b91&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -5682,7 +5767,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "mountain-hygge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6e11b6f8-2b6a-4218-9c14-8071798b15c5&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/47401da0-6416-40cc-b01b-ffe9e461c11f&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -5733,24 +5818,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "mountain-majesty",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c90937b0-8c74-4da9-bed7-2640b54c6319&settings=default"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "railey",
-      "baths": 4.0,
-      "beds": 5,
-      "community": "Mountainside",
-      "coordSource": "js",
-      "id": "railey-mountain-meadow",
-      "lat": 39.521009,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/mountain-meadow",
-      "lon": -79.334009,
-      "name": "Mountain Meadow",
-      "petFriendly": false,
-      "sleeps": 16,
-      "slug": "mountain-meadow",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8d9d2f63-bc00-4213-bd26-9994474f165e&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3781abeb-e928-4c2c-959e-b4bdf771f8d8&settings=default"
     },
     {
       "accessType": "other",
@@ -5767,7 +5835,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "mountain-mojo",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b093ef5e-3955-48d7-ba8b-19e8a418bca4&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a7384703-75d1-4340-adf6-7399371ea8b9&settings=default"
     },
     {
       "accessType": "other",
@@ -5784,7 +5852,7 @@
       "petFriendly": false,
       "sleeps": 18,
       "slug": "mountain-paradise",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/588ced20-46e9-442c-8626-77f9b944e6cd&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/fac94f9d-c6d5-4e1d-9e75-fd2c112f7f2a&settings=default"
     },
     {
       "accessType": "other",
@@ -5886,7 +5954,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "mystic-haven",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9bb4c76c-56b0-4753-a47f-85ea0a6da70f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f9c8b5f6-fc8a-4eaf-9808-21fbd2cdc0b2&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -5920,7 +5988,7 @@
       "petFriendly": true,
       "sleeps": 16,
       "slug": "namastay-lake",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4c2015b3-d158-40ca-bd06-3abadc64ff7f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/37754408-cca2-47f1-9f4f-5d6487b3e340&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -5954,7 +6022,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "nest-and-rest",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e9fe5198-60ed-420f-b117-dcc9992a71ac&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/7a5a64a6-a8bc-427e-a88d-fed5d3b6d0c6&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -5971,7 +6039,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "nik-n-hawk-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c2c3bce9-7e72-4698-a6ea-a503a021e3ca&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9a36ff9e-30d6-4f3f-b969-1c0aa3e557bf&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -5988,7 +6056,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "o-chalet",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/42a7b719-01f7-495d-a022-af8982cce056&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3d49cdb7-90a4-40fa-88d2-a95e9bda2d0f&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6036,7 +6104,7 @@
       "listingURL": "https://www.deepcreek.com/vacation-rentals/our-neck-woods",
       "lon": -79.36302,
       "name": "Our Neck Of The Woods",
-      "petFriendly": false,
+      "petFriendly": true,
       "sleeps": 12,
       "slug": "our-neck-woods",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d33d5ed6-23ef-4f81-9d97-615cb2a6cc36&settings=default"
@@ -6107,7 +6175,7 @@
       "petFriendly": true,
       "sleeps": 14,
       "slug": "overlook-ridge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/eddb6e0a-2a9b-4ab8-b45a-72352758de31&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ae91a6a6-d93d-46b9-a60a-40ae8ca8f0ab&settings=default"
     },
     {
       "accessType": "other",
@@ -6124,7 +6192,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "owl-cabin",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8c7d6165-fce8-4316-8e00-2b042ff6675f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8ff44d44-338e-445c-b7d0-dc01a6d2f3f8&settings=default"
     },
     {
       "accessType": "other",
@@ -6209,7 +6277,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "paradise-view",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/adfce228-901c-47ab-aa00-3b722182a6f2&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4fd469a4-baba-4779-83e7-f5c12a792d86&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -6243,7 +6311,7 @@
       "petFriendly": false,
       "sleeps": 24,
       "slug": "paradiso-montano",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/2744ebf9-f831-46b7-87ae-8f83e84b0e95&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/250dca01-35e8-4ff2-9202-9eb012655a4a&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6260,7 +6328,7 @@
       "petFriendly": true,
       "sleeps": 11,
       "slug": "pats-perch",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/231c8111-c30c-4507-87aa-a6695b361b6c&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c8f04ea5-3672-4fe3-89df-899b6be6adcb&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -6311,7 +6379,7 @@
       "petFriendly": false,
       "sleeps": 7,
       "slug": "peace-mind",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d93f56e3-eef7-47b3-adc3-5f5c90a24d53&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/06263a74-0be5-4814-b1ce-c226682444a5&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6376,10 +6444,10 @@
       "listingURL": "https://www.deepcreek.com/vacation-rentals/pebble-beach",
       "lon": -79.308146,
       "name": "Pebble Beach",
-      "petFriendly": false,
+      "petFriendly": true,
       "sleeps": 12,
       "slug": "pebble-beach",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b956da5c-952d-4a9b-9233-b98332468eb1&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b49b25b1-dd12-4d7c-a7a0-1e5a350ba78c&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6447,7 +6515,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "pinnacle-perch",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/22a9b326-818d-4ea9-abd4-e4bf15f57f26&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/54a08178-b2b7-4750-a2ca-89c9dca3e779&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -6464,7 +6532,7 @@
       "petFriendly": false,
       "sleeps": 13,
       "slug": "pisces-rock",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/0ef62cc9-baee-4146-9cd5-86e345c84e91&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4b5674c9-62a9-499a-abcd-f851565b61d1&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6498,7 +6566,7 @@
       "petFriendly": false,
       "sleeps": 22,
       "slug": "playin-hooky",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/80019af1-66d5-4941-a758-0f8da8506ca5&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/91742a04-0666-4edb-8918-c6cac129611f&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6549,7 +6617,7 @@
       "petFriendly": false,
       "sleeps": 6,
       "slug": "r-r-cabin",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9ce6cb37-91cc-4273-9718-c4027decad68&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3863c4af-0278-441a-adaf-a5027730fc5b&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -6567,23 +6635,6 @@
       "sleeps": 14,
       "slug": "raphaels-retreat",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6e1447d0-f469-41ab-9a4b-01efb17c85c3&settings=default"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "railey",
-      "baths": 4.5,
-      "beds": 5,
-      "community": "Lake Pointe",
-      "coordSource": "js",
-      "id": "railey-rapture",
-      "lat": 39.557461,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/rapture",
-      "lon": -79.359102,
-      "name": "Rapture",
-      "petFriendly": false,
-      "sleeps": 14,
-      "slug": "rapture",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/323ebc7b-a1df-4a78-a95a-93b9502f2978&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6617,7 +6668,7 @@
       "petFriendly": false,
       "sleeps": 11,
       "slug": "red-dog-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/757acbab-f129-477a-991d-2eecc48e2862&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/08bf8abe-66f1-4208-9117-47ad07297fd5&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6634,24 +6685,7 @@
       "petFriendly": true,
       "sleeps": 16,
       "slug": "red-fox",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/91e53fa9-5e07-43c0-8dfb-31ad98423f3c&settings=default"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "railey",
-      "baths": 3.5,
-      "beds": 4,
-      "community": "The Pinnacle",
-      "coordSource": "js",
-      "id": "railey-red-moose-lodge",
-      "lat": 39.50447,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/red-moose-lodge",
-      "lon": -79.30753,
-      "name": "Red Moose Lodge",
-      "petFriendly": false,
-      "sleeps": 10,
-      "slug": "red-moose-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d4c61862-162b-452d-8ef0-7bf07d081d4d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a95c06c2-c680-4e90-8194-6dfd4984ab68&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -6668,7 +6702,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "reel-good-times",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1af490f5-c8f7-48cc-af43-0dba874e83e3&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9071022c-ef45-43f7-9387-9e0cd5290426&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6686,6 +6720,23 @@
       "sleeps": 9,
       "slug": "reflections",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/21b42e3d-89de-4d05-b0c7-dd6f015ce1fd&settings=default"
+    },
+    {
+      "accessType": "other",
+      "agency": "railey",
+      "baths": 3.0,
+      "beds": 4,
+      "community": "Silver Ridge",
+      "coordSource": "js",
+      "id": "railey-relaxation-ridge",
+      "lat": 39.500104,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/relaxation-ridge",
+      "lon": -79.323393,
+      "name": "Relaxation Ridge",
+      "petFriendly": true,
+      "sleeps": 12,
+      "slug": "relaxation-ridge",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/dc44d030-4db9-483a-9564-ca501268e90a&settings=default"
     },
     {
       "accessType": "other",
@@ -6736,7 +6787,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "rock-lodge-retreat",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d058b3c4-0e2b-46f6-beaa-e38e530ad71b&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ac39e17d-9a2b-4772-b6ec-0178f069dafd&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6753,7 +6804,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "rocky-knoll-ii",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e8d66212-9f15-4b0d-95f2-4b6c86a4b938&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3ea6f3cb-dd5a-4351-98de-354a680f3540&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6788,6 +6839,23 @@
       "sleeps": 18,
       "slug": "ronnies-retreat",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/70dc1fd9-3ad4-4fc2-9110-7cfc76351c6b&settings=default"
+    },
+    {
+      "accessType": "other",
+      "agency": "railey",
+      "baths": 2.0,
+      "beds": 3,
+      "community": "Deep South",
+      "coordSource": "js",
+      "id": "railey-rose-hill-farm",
+      "lat": 39.498129,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/rose-hill-farm",
+      "lon": -79.243221,
+      "name": "Rose Hill Farm",
+      "petFriendly": false,
+      "sleeps": 6,
+      "slug": "rose-hill-farm",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/458cd194-a108-4a45-b7c1-bd80c442e728&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6872,7 +6940,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "sailors-point",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a54ac1f8-2707-4e89-a832-db8a235693e2&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d49fb1bc-a743-4d35-b81a-a65051ce8ef3&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -6906,7 +6974,7 @@
       "petFriendly": false,
       "sleeps": 24,
       "slug": "scenic-serenity",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/740ded2d-9955-4db5-afbe-59f4f7a7df33&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6dbf7551-e7b6-4d5b-bd22-dcbf9c00ba65&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -7008,7 +7076,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "shiver-me-timbers",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8ee71fdf-a3b0-438c-86db-544cd519cccc&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/5b21fa2a-3f23-4cd7-8a55-5e19863210c7&settings=default"
     },
     {
       "accessType": "other",
@@ -7098,6 +7166,23 @@
     {
       "accessType": "other",
       "agency": "railey",
+      "baths": 5.0,
+      "beds": 5,
+      "community": "Pysell Crosscut",
+      "coordSource": "js",
+      "id": "railey-skyline-ridge",
+      "lat": 39.439441,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/skyline-ridge",
+      "lon": -79.324306,
+      "name": "Skyline Ridge",
+      "petFriendly": true,
+      "sleeps": 11,
+      "slug": "skyline-ridge",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f35a7376-7617-45e0-a9d4-2ceb4b1e6e8e&settings=default"
+    },
+    {
+      "accessType": "other",
+      "agency": "railey",
       "baths": 4.5,
       "beds": 4,
       "community": "The View",
@@ -7128,23 +7213,6 @@
       "sleeps": 14,
       "slug": "slopes-boats-birdies",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bd1f51a7-6b58-4597-a6e1-4a62e904470c&settings=default"
-    },
-    {
-      "accessType": "other",
-      "agency": "railey",
-      "baths": 4.0,
-      "beds": 4,
-      "community": "Kendall Camp",
-      "coordSource": "js",
-      "id": "railey-slopeside-haven",
-      "lat": 39.545874,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/slopeside-haven",
-      "lon": -79.36799,
-      "name": "Slopeside Haven",
-      "petFriendly": false,
-      "sleeps": 12,
-      "slug": "slopeside-haven",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f63efdc8-805a-45fd-b28d-e7d2dd62c512&settings=default"
     },
     {
       "accessType": "other",
@@ -7285,6 +7353,40 @@
     {
       "accessType": "lakefront",
       "agency": "railey",
+      "baths": 3.0,
+      "beds": 3,
+      "community": "Pinebreeze",
+      "coordSource": "js",
+      "id": "railey-so-so-good",
+      "lat": 39.545209,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/so-so-good",
+      "lon": -79.353237,
+      "name": "So So Good",
+      "petFriendly": true,
+      "sleeps": 8,
+      "slug": "so-so-good",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b6006a73-3067-4d98-af42-076266ba1360&settings=default"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "railey",
+      "baths": 3.0,
+      "beds": 5,
+      "community": "Paradise Heights",
+      "coordSource": "js",
+      "id": "railey-stairway-paradise",
+      "lat": 39.496915,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/stairway-paradise",
+      "lon": -79.309612,
+      "name": "Stairway to Paradise",
+      "petFriendly": false,
+      "sleeps": 14,
+      "slug": "stairway-paradise",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c5d97f53-5d1c-4072-abde-01abc95c179f&settings=default"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "railey",
       "baths": 3.5,
       "beds": 4,
       "community": "Glen Cove",
@@ -7348,7 +7450,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "stilwater-retreat",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9b768156-dcdf-4dac-86b2-12958e94a618&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6e454671-f2a9-488c-813b-ce5e68ace697&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -7399,7 +7501,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "stone-run-cottage",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/6d6ae707-0f92-4ff6-9f9e-9faaeb811813&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3ee3a023-8d60-4b62-87e3-b7754eef2079&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -7501,7 +7603,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "summerside",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/960dd03d-ef28-469f-98da-cf3a8a986466&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/684446c0-03a2-414c-ae8f-9d66619506a2&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -7552,7 +7654,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "sun-n-ski",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1a46a1bb-e43f-4708-bbe8-d81ed3736219&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d1fdb62a-8bab-480e-bd6b-55f7708be41b&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -7572,6 +7674,23 @@
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bb2fc10a-2091-4d65-acfe-119940bdecc0&settings=default"
     },
     {
+      "accessType": "other",
+      "agency": "railey",
+      "baths": 3.5,
+      "beds": 3,
+      "community": "Highline",
+      "coordSource": "js",
+      "id": "railey-sundance-smores",
+      "lat": 39.539968,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/sundance-smores",
+      "lon": -79.364849,
+      "name": "Sundance & Smores",
+      "petFriendly": false,
+      "sleeps": 8,
+      "slug": "sundance-smores",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/587a9781-8ffa-42f6-bf4b-499ac2bfa8a5&settings=default"
+    },
+    {
       "accessType": "lakeaccess",
       "agency": "railey",
       "baths": 3.0,
@@ -7586,7 +7705,7 @@
       "petFriendly": true,
       "sleeps": 10,
       "slug": "sunlit-serenity",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c3854362-5c83-414d-b1a0-e91746086f9d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/7c0cf766-e0d6-49f3-bc92-0f297e010f5f&settings=default"
     },
     {
       "accessType": "other",
@@ -7671,7 +7790,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "swedes-waters-edge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bef72acf-1aab-4d62-bce8-9b264a8cd04f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9428c46e-6415-4aa6-af1a-0f82e8b7347b&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -7688,7 +7807,7 @@
       "petFriendly": false,
       "sleeps": 20,
       "slug": "sweet-dreams",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/0ba86b98-912d-46fd-aece-efc797acb4cf&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9826c5ca-a589-4cd9-9c53-b69ea52e955a&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -7739,7 +7858,7 @@
       "petFriendly": false,
       "sleeps": 11,
       "slug": "tall-timbers",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ceef4290-ba83-4b3d-9d25-4db9f7ff0365&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b33c3911-670e-45f8-848c-9d02826175bc&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -7778,19 +7897,19 @@
     {
       "accessType": "other",
       "agency": "railey",
-      "baths": 5.0,
-      "beds": 5,
-      "community": null,
+      "baths": 3.5,
+      "beds": 4,
+      "community": "The View",
       "coordSource": "js",
-      "id": "railey-tbd-1875-pysell-crosscut-road",
-      "lat": 39.439441,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/tbd-1875-pysell-crosscut-road",
-      "lon": -79.324306,
-      "name": "TBD: 1875 Pysell Crosscut Road",
+      "id": "railey-tbd-670-woodlands-hill-lane",
+      "lat": 39.500473,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/tbd-670-woodlands-hill-lane",
+      "lon": -79.356228,
+      "name": "TBD: 670 Woodlands Hill Lane",
       "petFriendly": false,
-      "sleeps": 4,
-      "slug": "tbd-1875-pysell-crosscut-road",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/21a2e554-5f5c-4ad1-ab79-75c77dacd683&settings=default"
+      "sleeps": 8,
+      "slug": "tbd-670-woodlands-hill-lane",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/332d48f0-013a-4cea-a0fa-3601ace8660a&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -7807,7 +7926,7 @@
       "petFriendly": true,
       "sleeps": 13,
       "slug": "tee-time",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c50018c1-f3e0-487d-bb84-3691d6ad7f73&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4a202655-8a80-4496-b632-0942661a3681&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -7839,9 +7958,9 @@
       "lon": -79.361168,
       "name": "Timber Ridge Reserve",
       "petFriendly": false,
-      "sleeps": 6,
+      "sleeps": 10,
       "slug": "timber-ridge-reserve",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a831747f-1d05-4eeb-a85b-471f0475449d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ad54e7d7-f414-431f-8d33-04f2d786cf84&settings=default"
     },
     {
       "accessType": "other",
@@ -7858,7 +7977,7 @@
       "petFriendly": false,
       "sleeps": 16,
       "slug": "timber-run-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c3112d4e-2866-4f48-a68b-8167f41c23d4&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/cc4340a2-367b-45e4-8c5f-6f6e564f5890&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -7892,7 +8011,7 @@
       "petFriendly": false,
       "sleeps": 28,
       "slug": "timberlodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d29760d9-e62c-4c6e-a3c5-82e400941440&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b24550cc-e413-4301-89fa-8be3d9bdb74a&settings=default"
     },
     {
       "accessType": "other",
@@ -7901,15 +8020,15 @@
       "beds": 1,
       "community": "Route 219 (Garrett Hwy)",
       "coordSource": "js",
-      "id": "railey-tiny-house-big-view",
+      "id": "railey-tinysaurus-rex",
       "lat": 39.513503,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/tiny-house-big-view",
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/tinysaurus-rex",
       "lon": -79.323802,
-      "name": "Tiny House, Big View",
+      "name": "Tinysaurus Rex",
       "petFriendly": true,
       "sleeps": 6,
-      "slug": "tiny-house-big-view",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c7b4fc53-606f-4d30-888a-7169c70e06c9&settings=default"
+      "slug": "tinysaurus-rex",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/84cb06d3-bda9-4f9e-bc48-7ab29febbea0&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -7926,7 +8045,7 @@
       "petFriendly": true,
       "sleeps": 20,
       "slug": "tippy-canoe",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/46634209-e586-4009-8b3a-2c187f5a0c49&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bc3aeb20-f1c3-4162-ad16-245fd6dfbef1&settings=default"
     },
     {
       "accessType": "other",
@@ -7960,7 +8079,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "tipsy-timber-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ee2a2951-f483-40a6-ab4f-c8a8a0c38cee&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/c4d77351-9254-42d6-849c-112b29cf4b8a&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -7977,7 +8096,7 @@
       "petFriendly": true,
       "sleeps": 6,
       "slug": "tolson-cabin",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/647a33a9-7993-4d46-9d14-c664b8f6eb69&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d11cb74f-2689-4682-97da-32cd380054b0&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -8045,7 +8164,7 @@
       "petFriendly": false,
       "sleeps": 20,
       "slug": "treasured-memories",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/008738c9-c8fd-4063-8d1e-becb5d16fcf2&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/8ca927d2-23bd-4425-bbbc-20bc7fae6c53&settings=default"
     },
     {
       "accessType": "other",
@@ -8062,7 +8181,7 @@
       "petFriendly": false,
       "sleeps": 6,
       "slug": "tree-haus",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/a2245188-de01-4b2c-af99-dc40110cb964&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/32e1fbc2-ebb2-497f-8562-dd42161651d7&settings=default"
     },
     {
       "accessType": "other",
@@ -8079,7 +8198,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "tree-top-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bca1b432-e050-440f-bf91-c91802bdb765&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f00465dd-a2ab-4c3d-b537-f1102a8ba114&settings=default"
     },
     {
       "accessType": "other",
@@ -8130,7 +8249,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "tucked-away",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/1fb9adb2-8a6a-449b-be36-cd166a7510da&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e0a45356-e2b3-46fa-8808-ee3f3ad2e224&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -8147,7 +8266,24 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "tullamore",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e626b61f-16b8-4ddd-86c9-6ad80b6b5b35&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/60465802-d02f-4d3b-a821-54ce0edd0416&settings=default"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "railey",
+      "baths": 8.5,
+      "beds": 8,
+      "community": "Waterfront Greens",
+      "coordSource": "js",
+      "id": "railey-unforgettable",
+      "lat": 39.504909,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/unforgettable",
+      "lon": -79.275323,
+      "name": "Unforgettable",
+      "petFriendly": false,
+      "sleeps": 26,
+      "slug": "unforgettable",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/4c487788-2627-4044-a7b9-90d543145eeb&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -8165,6 +8301,23 @@
       "sleeps": 12,
       "slug": "unsalted-memories",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/fe2ecb26-e69f-4a72-b88d-dfcf7107f20c&settings=default"
+    },
+    {
+      "accessType": "lakeaccess",
+      "agency": "railey",
+      "baths": 3.5,
+      "beds": 4,
+      "community": "Waterfront Greens",
+      "coordSource": "js",
+      "id": "railey-viewtiful",
+      "lat": 39.512295,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/viewtiful",
+      "lon": -79.279491,
+      "name": "Viewtiful",
+      "petFriendly": false,
+      "sleeps": 12,
+      "slug": "viewtiful",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b87e290e-86af-45be-8acf-763aad79a35b&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -8252,23 +8405,6 @@
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/da4e5def-4d20-4080-ba26-bfd5b26f75cc&settings=default"
     },
     {
-      "accessType": "lakeaccess",
-      "agency": "railey",
-      "baths": 3.0,
-      "beds": 3,
-      "community": "Villages of Wisp",
-      "coordSource": "js",
-      "id": "railey-villages-wisp-33-lakeview-court",
-      "lat": 39.549653,
-      "listingURL": "https://www.deepcreek.com/vacation-rentals/villages-wisp-33-lakeview-court",
-      "lon": -79.361564,
-      "name": "Villages of Wisp #33 Lakeview Court",
-      "petFriendly": false,
-      "sleeps": 8,
-      "slug": "villages-wisp-33-lakeview-court",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ffd71611-a3ae-46f3-8cc7-985dd47101cd&settings=default"
-    },
-    {
       "accessType": "other",
       "agency": "railey",
       "baths": 3.5,
@@ -8352,6 +8488,23 @@
       "sleeps": 15,
       "slug": "wake-n-lake-0",
       "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/796089b4-6fd1-4b4e-bb16-6a969af3e14b&settings=default"
+    },
+    {
+      "accessType": "lakeaccess",
+      "agency": "railey",
+      "baths": 4.5,
+      "beds": 5,
+      "community": "Lake Pointe",
+      "coordSource": "js",
+      "id": "railey-wake-ski",
+      "lat": 39.557461,
+      "listingURL": "https://www.deepcreek.com/vacation-rentals/wake-ski",
+      "lon": -79.359102,
+      "name": "Wake & Ski",
+      "petFriendly": false,
+      "sleeps": 14,
+      "slug": "wake-ski",
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/323ebc7b-a1df-4a78-a95a-93b9502f2978&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -8504,7 +8657,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "whisked-away",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/9b5d55a6-e71b-4056-8c02-7e5200f8fa28&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/cbe0b32f-0294-4c4b-bfc0-32b12305db34&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -8555,7 +8708,7 @@
       "petFriendly": true,
       "sleeps": 9,
       "slug": "whitewater-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/aee75b76-11d1-4dcf-a247-c266cc3ed9c0&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/100291aa-1cc3-4f79-9e6c-b88d3dfcf055&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -8589,7 +8742,7 @@
       "petFriendly": false,
       "sleeps": 18,
       "slug": "wilderness-walk",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/d7dd60be-754f-4c59-8055-492399bf172d&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/e3e0a979-c26a-48a3-aae2-5cb5513dfbb1&settings=default"
     },
     {
       "accessType": "other",
@@ -8606,7 +8759,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "wildwood-ridge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/81781df3-8e29-49a8-8713-4d9ef1d0a300&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/777d6673-1f6b-49bb-b28a-2b96f9dae691&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -8657,7 +8810,7 @@
       "petFriendly": false,
       "sleeps": 24,
       "slug": "wine-and-roses",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/278a0982-c3ef-41ac-a7cd-d3a6820ee914&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/0e38feca-e9bf-45c0-a927-4c8481dc6547&settings=default"
     },
     {
       "accessType": "lakefront",
@@ -8674,7 +8827,7 @@
       "petFriendly": true,
       "sleeps": 14,
       "slug": "winslow-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/860b0f30-f418-422a-af34-9b90a1f884c2&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/bb2d75db-1960-4e50-a873-47b16687c409&settings=default"
     },
     {
       "accessType": "other",
@@ -8776,7 +8929,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "wispering-timbers",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/295a96e8-9a6a-44ef-ada4-102fae35823f&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f3c7c5af-853c-4412-8966-f7f8a7a67b60&settings=default"
     },
     {
       "accessType": "other",
@@ -8810,7 +8963,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "wispy-rebellion",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/ab85fde8-9ebb-46e3-b4b9-2c67c7188d6c&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/21d376e9-7898-4727-9e99-768be6149866&settings=default"
     },
     {
       "accessType": "other",
@@ -8878,7 +9031,7 @@
       "petFriendly": false,
       "sleeps": 16,
       "slug": "wynsome-run-lodge",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f19e75bb-7511-4ae8-b847-9ca1a7b31863&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/42d36ec0-00ad-44ba-a90a-a94b245f8fc6&settings=default"
     },
     {
       "accessType": "other",
@@ -8895,7 +9048,7 @@
       "petFriendly": false,
       "sleeps": 4,
       "slug": "yellowstone-yurt",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/b9ca9da2-ee5b-4ff7-88c0-f90847669f43&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/3e8bd41b-11ae-4717-8684-e8b1fd317fb5&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -8912,7 +9065,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "you-wish",
-      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/f4aa3325-d045-47cb-9392-6a1e62f48a22&settings=default"
+      "thumbnailURL": "https://images.rezfusion.com?optimize=true&rotate=true&quality=80&width=1600&source=https%3A//img.trackhs.com/x/https%3A//track-pm.s3.amazonaws.com/deepcreek/image/078d793d-32c5-452a-8eec-98e07a8067cf&settings=default"
     },
     {
       "accessType": "lakeaccess",
@@ -9172,6 +9325,23 @@
     {
       "accessType": "other",
       "agency": "redbarn",
+      "baths": 4.5,
+      "beds": 5,
+      "community": null,
+      "coordSource": "api",
+      "id": "redbarn-chalet-del-bosco",
+      "lat": 39.5438236,
+      "listingURL": "https://redbarnvacations.com/chalet-del-bosco/",
+      "lon": -79.3814219,
+      "name": "Chalet Del Bosco",
+      "petFriendly": false,
+      "sleeps": 12,
+      "slug": "chalet-del-bosco",
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1106982/1791819884_thumbnail.jpeg"
+    },
+    {
+      "accessType": "other",
+      "agency": "redbarn",
       "baths": 4.0,
       "beds": 5,
       "community": "North Camp",
@@ -9184,10 +9354,10 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "changes-in-altitude",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1063491/1780434122_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1063491/1797533301_thumbnail.jpeg"
     },
     {
-      "accessType": "lakefront",
+      "accessType": "other",
       "agency": "redbarn",
       "baths": 4.5,
       "beds": 5,
@@ -9236,6 +9406,23 @@
       "sleeps": 14,
       "slug": "cornerstone-crest",
       "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/530869/1739548632_thumbnail.jpeg"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "redbarn",
+      "baths": 4.5,
+      "beds": 4,
+      "community": "Marsh Hill",
+      "coordSource": "api",
+      "id": "redbarn-coves-edge",
+      "lat": 39.5551511,
+      "listingURL": "https://redbarnvacations.com/coves-edge/",
+      "lon": -79.3589432,
+      "name": "Cove's Edge",
+      "petFriendly": false,
+      "sleeps": 10,
+      "slug": "coves-edge",
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/999555/1793990176_thumbnail.jpeg"
     },
     {
       "accessType": "lakefront",
@@ -9303,7 +9490,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "deep-creek-vista",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1090649/1783445479_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1090649/1791819272_thumbnail.jpeg"
     },
     {
       "accessType": "other",
@@ -9357,21 +9544,21 @@
       "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/808418/1720035318_thumbnail.jpeg"
     },
     {
-      "accessType": "lakefront",
+      "accessType": "other",
       "agency": "redbarn",
-      "baths": 2.0,
-      "beds": 4,
-      "community": "Central McHenry",
+      "baths": 4.0,
+      "beds": 6,
+      "community": "Thousand Acres",
       "coordSource": "api",
-      "id": "redbarn-fox-den",
-      "lat": 39.5033093,
-      "listingURL": "https://redbarnvacations.com/fox-den/",
-      "lon": -79.312486,
-      "name": "Fox Den",
-      "petFriendly": true,
-      "sleeps": 9,
-      "slug": "fox-den",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/507000/1752255191_thumbnail.jpeg"
+      "id": "redbarn-fore-seasons",
+      "lat": 39.4810791,
+      "listingURL": "https://redbarnvacations.com/fore-seasons/",
+      "lon": -79.272203,
+      "name": "Fore Seasons",
+      "petFriendly": false,
+      "sleeps": 15,
+      "slug": "fore-seasons",
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1112108/1797542145_thumbnail.jpeg"
     },
     {
       "accessType": "lakefront",
@@ -9405,7 +9592,7 @@
       "petFriendly": true,
       "sleeps": 16,
       "slug": "grateful-greens",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/999944/1780007062_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/999944/1797530131_thumbnail.jpeg"
     },
     {
       "accessType": "other",
@@ -9490,7 +9677,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "holiday-house",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/982583/1783945889_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/982583/1797530274_thumbnail.jpeg"
     },
     {
       "accessType": "lakefront",
@@ -9643,24 +9830,7 @@
       "petFriendly": true,
       "sleeps": 13,
       "slug": "lakeshine-chalet",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/986779/1762803178_thumbnail.jpeg"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "redbarn",
-      "baths": 4.5,
-      "beds": 6,
-      "community": "Blakeslee",
-      "coordSource": "api",
-      "id": "redbarn-lakeslee-lodge",
-      "lat": 39.4710432,
-      "listingURL": "https://redbarnvacations.com/lakeslee-lodge/",
-      "lon": -79.3026551,
-      "name": "Lakeslee Lodge",
-      "petFriendly": true,
-      "sleeps": 16,
-      "slug": "lakeslee-lodge",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/968235/1760040501_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/986779/1797613233_thumbnail.jpeg"
     },
     {
       "accessType": "lakeaccess",
@@ -9818,6 +9988,23 @@
     {
       "accessType": "other",
       "agency": "redbarn",
+      "baths": 4.0,
+      "beds": 6,
+      "community": "North Camp",
+      "coordSource": "api",
+      "id": "redbarn-our-point-of-view",
+      "lat": 39.5404213,
+      "listingURL": "https://redbarnvacations.com/our-point-of-view/",
+      "lon": -79.3913186,
+      "name": "Our Point of View",
+      "petFriendly": true,
+      "sleeps": 16,
+      "slug": "our-point-of-view",
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1101507/1791825716_thumbnail.jpeg"
+    },
+    {
+      "accessType": "other",
+      "agency": "redbarn",
       "baths": 3.5,
       "beds": 5,
       "community": "North Camp",
@@ -9882,6 +10069,23 @@
       "sleeps": 12,
       "slug": "reel-paradise",
       "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/554000/1714396395_thumbnail.png"
+    },
+    {
+      "accessType": "other",
+      "agency": "redbarn",
+      "baths": 4.5,
+      "beds": 5,
+      "community": null,
+      "coordSource": "api",
+      "id": "redbarn-rocky-mountain-lodge",
+      "lat": 39.5312127,
+      "listingURL": "https://redbarnvacations.com/rocky-mountain-lodge/",
+      "lon": -79.3515971,
+      "name": "Rocky Mountain Lodge",
+      "petFriendly": true,
+      "sleeps": 10,
+      "slug": "rocky-mountain-lodge",
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1093926/1798126444_thumbnail.jpeg"
     },
     {
       "accessType": "other",
@@ -10051,7 +10255,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "summit-and-shore",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/988263/1788977337_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/988263/1795008347_thumbnail.jpeg"
     },
     {
       "accessType": "other",
@@ -10068,7 +10272,7 @@
       "petFriendly": true,
       "sleeps": 14,
       "slug": "summit-view-lodge",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1012272/1783429708_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1012272/1791895929_thumbnail.jpeg"
     },
     {
       "accessType": "lakeaccess",
@@ -10102,7 +10306,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "sundance-summit",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/986466/1763388440_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/986466/1792760261_thumbnail.jpeg"
     },
     {
       "accessType": "lakefront",
@@ -10136,7 +10340,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "tees-trees--skis",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1065217/1777042136_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1065217/1792502409_thumbnail.jpeg"
     },
     {
       "accessType": "lakefront",
@@ -10245,7 +10449,7 @@
       "agency": "redbarn",
       "baths": 6.0,
       "beds": 7,
-      "community": null,
+      "community": "Thousand Acres",
       "coordSource": "api",
       "id": "redbarn-walking-on-water",
       "lat": 39.483379,
@@ -10272,7 +10476,7 @@
       "petFriendly": true,
       "sleeps": 10,
       "slug": "wisp-lake-chalet",
-      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1020466/1780441834_thumbnail.jpeg"
+      "thumbnailURL": "https://gallery.streamlinevrs.com/stl-default-images/2126/home/1020466/1791809078_thumbnail.jpeg"
     },
     {
       "accessType": "other",
@@ -10564,6 +10768,23 @@
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/f7f20b65-1263-466e-a291-f0af3e4d0646"
     },
     {
+      "accessType": "other",
+      "agency": "taylormade",
+      "baths": 3.0,
+      "beds": 3,
+      "community": "North Deep Creek Lake",
+      "coordSource": "jsonld",
+      "id": "taylormade-0e4f5423-3e5e-419a-a0e7-57efd4616bbb",
+      "lat": 39.553909,
+      "listingURL": "https://deepcreekvacations.com/property/0e4f5423-3e5e-419a-a0e7-57efd4616bbb",
+      "lon": -79.359238,
+      "name": "Happy Landing",
+      "petFriendly": true,
+      "sleeps": 6,
+      "slug": "0e4f5423-3e5e-419a-a0e7-57efd4616bbb",
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/3d3b25bd-060a-4473-abc1-6602cbe05b3e"
+    },
+    {
       "accessType": "lakeaccess",
       "agency": "taylormade",
       "baths": 3.0,
@@ -10613,23 +10834,6 @@
       "sleeps": 12,
       "slug": "12195aaa-1dcf-4525-b2ba-c5165039bbd7",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/56de05ce-3cbc-4d8a-a53e-3db3f24e48a8"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "taylormade",
-      "baths": 4.0,
-      "beds": 4,
-      "community": "Central Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-12f59b28-2c72-4821-945b-481dd29b85fa",
-      "lat": 39.51271,
-      "listingURL": "https://deepcreekvacations.com/property/12f59b28-2c72-4821-945b-481dd29b85fa",
-      "lon": -79.32887,
-      "name": "Picture Perfect",
-      "petFriendly": true,
-      "sleeps": 12,
-      "slug": "12f59b28-2c72-4821-945b-481dd29b85fa",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/fc66d8e6-4023-42f1-b735-73b856758e3a"
     },
     {
       "accessType": "other",
@@ -10782,7 +10986,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "17296a16-d992-48ff-81d9-6cfa751f85a1",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/e6a54a8c-e0ca-483e-b659-b27dd133463b"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/65f74977-aba3-4d4f-910f-6d550979ceeb"
     },
     {
       "accessType": "other",
@@ -10817,23 +11021,6 @@
       "sleeps": 19,
       "slug": "17deb93e-e872-4a85-8161-fef67ef29c25",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/7c20cd99-22f8-4cea-a3af-59225ed47aa1"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "taylormade",
-      "baths": 3.0,
-      "beds": 4,
-      "community": "North Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-1895b2f5-ef42-47cc-9aa1-11fcc55f7da6",
-      "lat": 39.547183,
-      "listingURL": "https://deepcreekvacations.com/property/1895b2f5-ef42-47cc-9aa1-11fcc55f7da6",
-      "lon": -79.351786,
-      "name": "Cedar Shores Villa 10 - Bear Camp",
-      "petFriendly": false,
-      "sleeps": 9,
-      "slug": "1895b2f5-ef42-47cc-9aa1-11fcc55f7da6",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/b8137086-2084-4d46-ae90-2ce66f4f6cd5"
     },
     {
       "accessType": "other",
@@ -10936,23 +11123,6 @@
       "sleeps": 8,
       "slug": "1c91cfea-22a9-4926-9fad-6cdce698dcd1",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/75f26b44-1e2e-4010-8037-fffcb205dec6"
-    },
-    {
-      "accessType": "lakefront",
-      "agency": "taylormade",
-      "baths": 2.0,
-      "beds": 3,
-      "community": "North Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-1d9cf71c-57a7-438c-adba-fedd7966e951",
-      "lat": 39.54892,
-      "listingURL": "https://deepcreekvacations.com/property/1d9cf71c-57a7-438c-adba-fedd7966e951",
-      "lon": -79.35237,
-      "name": "Water's Edge",
-      "petFriendly": true,
-      "sleeps": 10,
-      "slug": "1d9cf71c-57a7-438c-adba-fedd7966e951",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/0df659d8-7c60-4aae-b17d-cbc65b739271"
     },
     {
       "accessType": "lakeaccess",
@@ -11093,7 +11263,7 @@
     {
       "accessType": "lakefront",
       "agency": "taylormade",
-      "baths": 7.0,
+      "baths": 8.0,
       "beds": 8,
       "community": "North Deep Creek Lake",
       "coordSource": "jsonld",
@@ -11275,7 +11445,7 @@
       "petFriendly": false,
       "sleeps": 15,
       "slug": "2deefd26-f163-4c32-a50c-d56c92e67aff",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/3c190f5a-0693-4139-827f-799d29c67528"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/86d906a0-eb2d-44d6-93d1-597762005460"
     },
     {
       "accessType": "lakeaccess",
@@ -11293,6 +11463,23 @@
       "sleeps": 8,
       "slug": "2dfbf919-57db-4ecf-a482-bb88851edeff",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/332657fd-598a-4c05-bba8-bff8bbef15bb"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "taylormade",
+      "baths": 5.0,
+      "beds": 7,
+      "community": "North Deep Creek Lake",
+      "coordSource": "jsonld",
+      "id": "taylormade-2e1216be-18c0-4ffd-a25f-23302e7f1ae6",
+      "lat": 39.518135,
+      "listingURL": "https://deepcreekvacations.com/property/2e1216be-18c0-4ffd-a25f-23302e7f1ae6",
+      "lon": -79.3153229,
+      "name": "Peaceful Paradise",
+      "petFriendly": false,
+      "sleeps": 18,
+      "slug": "2e1216be-18c0-4ffd-a25f-23302e7f1ae6",
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/09eaf1a0-c962-4725-838b-ab298802e442"
     },
     {
       "accessType": "other",
@@ -11343,7 +11530,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "2eb08b13-2040-4b64-9e93-15aa505e45f3",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/38b6bf5a-50f1-4f26-9184-12dffddea074"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/f63779ad-1d59-427d-842f-cd6ca60ed70a"
     },
     {
       "accessType": "lakeaccess",
@@ -11445,7 +11632,7 @@
       "petFriendly": false,
       "sleeps": 9,
       "slug": "32d149a2-d8dd-4fd3-846b-017bb0a19b69",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/36f875cd-d38d-4230-a59a-ce9c84a9f13c"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/f836f0fe-81fe-4edf-8043-4e873250a4f9"
     },
     {
       "accessType": "other",
@@ -11805,23 +11992,6 @@
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/ce924e7b-f06f-4536-b91d-041cb70e9cbf"
     },
     {
-      "accessType": "lakeaccess",
-      "agency": "taylormade",
-      "baths": 2.0,
-      "beds": 3,
-      "community": "North Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-42149456-f510-4240-a75f-7f830d1c6881",
-      "lat": 39.54888,
-      "listingURL": "https://deepcreekvacations.com/property/42149456-f510-4240-a75f-7f830d1c6881",
-      "lon": -79.3524,
-      "name": "Mountains View",
-      "petFriendly": true,
-      "sleeps": 8,
-      "slug": "42149456-f510-4240-a75f-7f830d1c6881",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/52da0337-e0b9-434a-8526-525c3fdaa5ca"
-    },
-    {
       "accessType": "other",
       "agency": "taylormade",
       "baths": 4.0,
@@ -11887,7 +12057,7 @@
       "petFriendly": false,
       "sleeps": 16,
       "slug": "431e0c1d-54db-4ba3-8f00-f88c1a136aad",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/059c9494-b6c3-486f-88ac-74001a9f9d92"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/fe62e1fa-ca0e-45eb-ad6e-3cef40387de4"
     },
     {
       "accessType": "other",
@@ -11938,7 +12108,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "440b5f09-01d2-48dd-a112-c8e91263193a",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/47eff030-0eaf-4682-b5b6-8089e91c134b"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/74c885dd-ef57-400f-8e95-6fd61c925070"
     },
     {
       "accessType": "other",
@@ -12179,23 +12349,6 @@
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/cae83c2e-d99d-4752-bb80-fcdece4e8caa"
     },
     {
-      "accessType": "lakefront",
-      "agency": "taylormade",
-      "baths": 3.0,
-      "beds": 5,
-      "community": "North Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-4bbf27f9-341e-45cd-9514-2ed5adf4dc5a",
-      "lat": 39.548601,
-      "listingURL": "https://deepcreekvacations.com/property/4bbf27f9-341e-45cd-9514-2ed5adf4dc5a",
-      "lon": -79.352976,
-      "name": "Cedar Shores Villa 03",
-      "petFriendly": false,
-      "sleeps": 12,
-      "slug": "4bbf27f9-341e-45cd-9514-2ed5adf4dc5a",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/0ad67626-f96d-4acc-a831-29817cd4f000"
-    },
-    {
       "accessType": "lakeaccess",
       "agency": "taylormade",
       "baths": 5.0,
@@ -12400,23 +12553,6 @@
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/ac5a9cc6-1395-4fd8-a2bc-472fb4eaa407"
     },
     {
-      "accessType": "lakefront",
-      "agency": "taylormade",
-      "baths": 2.0,
-      "beds": 3,
-      "community": "South Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-57257354-ba30-4c3d-b8ca-940f13b29001",
-      "lat": 39.488596,
-      "listingURL": "https://deepcreekvacations.com/property/57257354-ba30-4c3d-b8ca-940f13b29001",
-      "lon": -79.31072017,
-      "name": "Lakeview Retreat",
-      "petFriendly": false,
-      "sleeps": 8,
-      "slug": "57257354-ba30-4c3d-b8ca-940f13b29001",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/bb0e0dfb-7b54-48e8-9235-daddb23f5fe5"
-    },
-    {
       "accessType": "lakeaccess",
       "agency": "taylormade",
       "baths": 6.0,
@@ -12606,40 +12742,6 @@
     {
       "accessType": "lakefront",
       "agency": "taylormade",
-      "baths": 8.0,
-      "beds": 6,
-      "community": "West Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-60170e65-cd3d-4c02-9283-2fc28da3d1e7",
-      "lat": 39.50658,
-      "listingURL": "https://deepcreekvacations.com/property/60170e65-cd3d-4c02-9283-2fc28da3d1e7",
-      "lon": -79.36189,
-      "name": "Boulder House",
-      "petFriendly": false,
-      "sleeps": 16,
-      "slug": "60170e65-cd3d-4c02-9283-2fc28da3d1e7",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/396ed79a-dc58-41bf-9bd3-1d08627ada17"
-    },
-    {
-      "accessType": "lakeaccess",
-      "agency": "taylormade",
-      "baths": 4.0,
-      "beds": 5,
-      "community": "North Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-601cd6b7-dfd7-4270-ab08-ec5e446d706b",
-      "lat": 39.5332,
-      "listingURL": "https://deepcreekvacations.com/property/601cd6b7-dfd7-4270-ab08-ec5e446d706b",
-      "lon": -79.35965,
-      "name": "Family Sanity",
-      "petFriendly": true,
-      "sleeps": 14,
-      "slug": "601cd6b7-dfd7-4270-ab08-ec5e446d706b",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/e3e1bb37-6dba-4189-9f2f-7c4490d5313b"
-    },
-    {
-      "accessType": "lakefront",
-      "agency": "taylormade",
       "baths": 6.0,
       "beds": 5,
       "community": "North Deep Creek Lake",
@@ -12793,6 +12895,23 @@
     {
       "accessType": "lakefront",
       "agency": "taylormade",
+      "baths": 3.0,
+      "beds": 4,
+      "community": "West Deep Creek Lake",
+      "coordSource": "jsonld",
+      "id": "taylormade-65e14461-0612-4092-87d4-00b8065e9ab4",
+      "lat": 39.50417,
+      "listingURL": "https://deepcreekvacations.com/property/65e14461-0612-4092-87d4-00b8065e9ab4",
+      "lon": -79.31564,
+      "name": "Lakeside Vista",
+      "petFriendly": false,
+      "sleeps": 10,
+      "slug": "65e14461-0612-4092-87d4-00b8065e9ab4",
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/58881c90-e622-44e2-ae51-bc587e0f6aac"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "taylormade",
       "baths": 5.0,
       "beds": 6,
       "community": "West Deep Creek Lake",
@@ -12874,6 +12993,23 @@
       "sleeps": 12,
       "slug": "66f43924-6ca0-46de-a699-721d31010561",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/d3e207db-fbbc-40a8-a05a-0a3ceb0ff9e1"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "taylormade",
+      "baths": 4.0,
+      "beds": 5,
+      "community": "Central Deep Creek Lake",
+      "coordSource": "jsonld",
+      "id": "taylormade-6789b608-4161-49f7-999a-3fb236497243",
+      "lat": 39.52054,
+      "listingURL": "https://deepcreekvacations.com/property/6789b608-4161-49f7-999a-3fb236497243",
+      "lon": -79.31792,
+      "name": "Special Memories",
+      "petFriendly": false,
+      "sleeps": 14,
+      "slug": "6789b608-4161-49f7-999a-3fb236497243",
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/b7f45bac-f26a-429a-8593-96834c15f89a"
     },
     {
       "accessType": "other",
@@ -13032,7 +13168,7 @@
       "accessType": "lakefront",
       "agency": "taylormade",
       "baths": 3.0,
-      "beds": 3,
+      "beds": 2,
       "community": "North Deep Creek Lake",
       "coordSource": "jsonld",
       "id": "taylormade-6e736fc3-9b5a-4bf9-b1c3-e20b06715799",
@@ -13041,7 +13177,7 @@
       "lon": -79.34509073,
       "name": "Winter Green Lodge",
       "petFriendly": false,
-      "sleeps": 10,
+      "sleeps": 8,
       "slug": "6e736fc3-9b5a-4bf9-b1c3-e20b06715799",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/af82e388-63f8-459d-b016-92d5eced9433"
     },
@@ -13337,7 +13473,7 @@
     {
       "accessType": "other",
       "agency": "taylormade",
-      "baths": 2.0,
+      "baths": 3.0,
       "beds": 2,
       "community": "West Deep Creek Lake",
       "coordSource": "jsonld",
@@ -13350,6 +13486,23 @@
       "sleeps": 7,
       "slug": "7eee34f9-ff75-43c8-bf86-b4f907064995",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/d0f00550-cff8-405b-a27a-0a45373d86d9"
+    },
+    {
+      "accessType": "other",
+      "agency": "taylormade",
+      "baths": 3.0,
+      "beds": 4,
+      "community": "North Deep Creek Lake",
+      "coordSource": "jsonld",
+      "id": "taylormade-7fa2b9eb-1f84-4c2d-aac6-2b3c96229c11",
+      "lat": 39.558211,
+      "listingURL": "https://deepcreekvacations.com/property/7fa2b9eb-1f84-4c2d-aac6-2b3c96229c11",
+      "lon": -79.351074,
+      "name": "Lake Lions Retreat",
+      "petFriendly": false,
+      "sleeps": 8,
+      "slug": "7fa2b9eb-1f84-4c2d-aac6-2b3c96229c11",
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/fd7a3eee-fe89-42cb-934b-c34f8261e8ed"
     },
     {
       "accessType": "other",
@@ -13469,23 +13622,6 @@
       "sleeps": 14,
       "slug": "81c9f950-d361-41ab-8c03-2c5d0244e933",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/4db205b3-f7e6-4077-9254-074ac39789bb"
-    },
-    {
-      "accessType": "other",
-      "agency": "taylormade",
-      "baths": 3.0,
-      "beds": 5,
-      "community": "North Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-830cad1a-40e2-4dbb-ab1b-508a62f2275c",
-      "lat": 39.53975,
-      "listingURL": "https://deepcreekvacations.com/property/830cad1a-40e2-4dbb-ab1b-508a62f2275c",
-      "lon": -79.39365,
-      "name": "Almost Eden",
-      "petFriendly": false,
-      "sleeps": 12,
-      "slug": "830cad1a-40e2-4dbb-ab1b-508a62f2275c",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/ab8b2681-def1-4ed9-a8fb-2ad8198e0b14"
     },
     {
       "accessType": "lakeaccess",
@@ -13624,6 +13760,23 @@
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/16ac3948-3ff8-4657-8574-f44c017f77d5"
     },
     {
+      "accessType": "lakeaccess",
+      "agency": "taylormade",
+      "baths": 3.0,
+      "beds": 4,
+      "community": "South Deep Creek Lake",
+      "coordSource": "jsonld",
+      "id": "taylormade-8d695ef9-3b65-4ca2-b98e-b97abb5b01ba",
+      "lat": 39.4711,
+      "listingURL": "https://deepcreekvacations.com/property/8d695ef9-3b65-4ca2-b98e-b97abb5b01ba",
+      "lon": -79.304103,
+      "name": "Black Bear Lodge",
+      "petFriendly": true,
+      "sleeps": 12,
+      "slug": "8d695ef9-3b65-4ca2-b98e-b97abb5b01ba",
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/7197d620-5c37-4626-b381-49043f06e300"
+    },
+    {
       "accessType": "lakefront",
       "agency": "taylormade",
       "baths": 3.0,
@@ -13689,24 +13842,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "8ee620eb-0fd7-4a8a-8141-7009c9cb8c27",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/c392a953-c47e-4479-a9ee-8d1157b6da0b"
-    },
-    {
-      "accessType": "lakefront",
-      "agency": "taylormade",
-      "baths": 4.0,
-      "beds": 6,
-      "community": "Central Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-8f847b4f-7109-407b-923e-b3269167ff17",
-      "lat": 39.522634,
-      "listingURL": "https://deepcreekvacations.com/property/8f847b4f-7109-407b-923e-b3269167ff17",
-      "lon": -79.319636,
-      "name": "Our Golden Retreat",
-      "petFriendly": true,
-      "sleeps": 12,
-      "slug": "8f847b4f-7109-407b-923e-b3269167ff17",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/e43c14d9-42ed-4eff-b98f-bffd5a21a12a"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/9fbb18b1-f650-4ec8-b0d6-232a1427eb6b"
     },
     {
       "accessType": "other",
@@ -13777,23 +13913,6 @@
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/32504591-ff12-457b-817a-6d00afbda400"
     },
     {
-      "accessType": "lakefront",
-      "agency": "taylormade",
-      "baths": 3.0,
-      "beds": 5,
-      "community": "Central Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-92a36589-8fc1-47c3-8217-9250e6adaa26",
-      "lat": 39.533235,
-      "listingURL": "https://deepcreekvacations.com/property/92a36589-8fc1-47c3-8217-9250e6adaa26",
-      "lon": -79.3236,
-      "name": "Lake Life HQ",
-      "petFriendly": true,
-      "sleeps": 12,
-      "slug": "92a36589-8fc1-47c3-8217-9250e6adaa26",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/d7d7b5d7-9d35-4e2c-9efc-d5a4a3e21429"
-    },
-    {
       "accessType": "other",
       "agency": "taylormade",
       "baths": 3.0,
@@ -13808,7 +13927,7 @@
       "petFriendly": false,
       "sleeps": 9,
       "slug": "92e3e009-2a0d-429e-846c-df49ba8f2a8e",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/f2bb4f3c-8e3d-492f-865e-340ac67273cd"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/96e1e22c-aaca-4b18-b265-dd0dc13b3af0"
     },
     {
       "accessType": "lakeaccess",
@@ -13842,7 +13961,7 @@
       "petFriendly": false,
       "sleeps": 13,
       "slug": "939909e6-4253-4d80-9e7e-ddd48f4141da",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/77560fc4-ef35-4776-936a-9c457f90d472"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/90ce3212-880c-4550-bd2d-e25ba482a138"
     },
     {
       "accessType": "lakefront",
@@ -13944,7 +14063,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "9829717a-7f96-4104-8008-3e32a4a862dd",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/cb1d9b39-5c80-464d-b981-8eeaf1bac28b"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/a3810757-180a-44b7-b6f1-d3f8dc12d4be"
     },
     {
       "accessType": "lakefront",
@@ -14044,7 +14163,7 @@
       "lon": -79.28806,
       "name": "Rustic Retreat",
       "petFriendly": false,
-      "sleeps": 8,
+      "sleeps": 6,
       "slug": "9d5574b3-0b3e-4758-8831-698c517a1695",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/ff279dc0-3877-4a22-8fbe-1048038c1238"
     },
@@ -14132,23 +14251,6 @@
       "sleeps": 10,
       "slug": "9fa6035c-5733-41d4-8530-530414a427a8",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/dcbba6ed-21b8-4385-abb0-eff8fb654bac"
-    },
-    {
-      "accessType": "other",
-      "agency": "taylormade",
-      "baths": 5.0,
-      "beds": 5,
-      "community": "North Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-a0d963ec-8e20-4145-aea4-98944e7ffbe1",
-      "lat": 39.544799,
-      "listingURL": "https://deepcreekvacations.com/property/a0d963ec-8e20-4145-aea4-98944e7ffbe1",
-      "lon": -79.364333,
-      "name": "One Ski Hill",
-      "petFriendly": false,
-      "sleeps": 12,
-      "slug": "a0d963ec-8e20-4145-aea4-98944e7ffbe1",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/a5b8f21f-87ff-4341-9522-86737fb2d7b2"
     },
     {
       "accessType": "lakeaccess",
@@ -14267,7 +14369,7 @@
       "petFriendly": true,
       "sleeps": 9,
       "slug": "a5346af1-450b-433e-89c4-1212687db9f8",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/d66f1ba0-a5d7-420a-aaec-640261f7416e"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/6a2ed94d-d50a-4e43-86e1-9a669658144a"
     },
     {
       "accessType": "lakeaccess",
@@ -14549,9 +14651,9 @@
       "community": "North Deep Creek Lake",
       "coordSource": "jsonld",
       "id": "taylormade-b15cb950-be8b-4f7b-a7c6-49914e71346b",
-      "lat": 39.558408,
+      "lat": 39.558448,
       "listingURL": "https://deepcreekvacations.com/property/b15cb950-be8b-4f7b-a7c6-49914e71346b",
-      "lon": -79.3554825,
+      "lon": -79.350537,
       "name": "Lake House #9",
       "petFriendly": false,
       "sleeps": 9,
@@ -14590,7 +14692,7 @@
       "petFriendly": false,
       "sleeps": 14,
       "slug": "b35e2cba-ea78-4815-b46c-ae743ce044c9",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/933c58eb-207e-4bb9-a7ca-bf3fbd840557"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/4d17bcd4-6168-479d-b944-ce71154a229b"
     },
     {
       "accessType": "lakeaccess",
@@ -14658,7 +14760,7 @@
       "petFriendly": false,
       "sleeps": 6,
       "slug": "b7d6e0bd-3fa6-452a-90bb-5f33cc1f1546",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/3cbaf18b-5e75-4c67-92e9-ec9314496ad6"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/2d48e51e-f72f-4d07-bbeb-27ce577a910d"
     },
     {
       "accessType": "lakeaccess",
@@ -14794,7 +14896,7 @@
       "petFriendly": true,
       "sleeps": 12,
       "slug": "ba9df6ed-2d5a-4cc0-97ae-d6d1ac370487",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/7dc858db-a9a3-4b77-ad9d-48f91763fb2f"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/f5529877-f3db-412c-95c1-8943b49d15aa"
     },
     {
       "accessType": "lakefront",
@@ -14828,7 +14930,7 @@
       "petFriendly": true,
       "sleeps": 8,
       "slug": "bc736663-1bce-4a98-a2c9-edcd484c6a1f",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/45f9b683-8a3d-4a89-9b1e-60b6ef0d0f7b"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/e947116d-4277-46da-9761-db177335028b"
     },
     {
       "accessType": "other",
@@ -14930,7 +15032,7 @@
       "petFriendly": false,
       "sleeps": 8,
       "slug": "c20fef29-d9de-4b69-b3de-b1f1a038605c",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/71ed27d3-691c-4dd3-bcbf-ba52c32a8ff0"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/7ac00790-b209-44e4-8b60-3e4e76213d19"
     },
     {
       "accessType": "lakeaccess",
@@ -14982,23 +15084,6 @@
       "sleeps": 12,
       "slug": "c4e64c46-e935-44b5-b2e5-afce82a9cbae",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/1e994a58-b670-41c4-a29c-1df63eb80695"
-    },
-    {
-      "accessType": "other",
-      "agency": "taylormade",
-      "baths": 5.0,
-      "beds": 5,
-      "community": "North Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-c5549ace-fb88-4d37-ba82-2960b09ea76f",
-      "lat": 39.54056,
-      "listingURL": "https://deepcreekvacations.com/property/c5549ace-fb88-4d37-ba82-2960b09ea76f",
-      "lon": -79.39343,
-      "name": "Parhelion Chalet",
-      "petFriendly": false,
-      "sleeps": 12,
-      "slug": "c5549ace-fb88-4d37-ba82-2960b09ea76f",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/0f1b1573-4506-4253-aa3d-de1f7c5a69f5"
     },
     {
       "accessType": "lakefront",
@@ -15117,7 +15202,7 @@
       "petFriendly": false,
       "sleeps": 24,
       "slug": "ca5502bb-c634-488f-a1bf-32498835aad5",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/cc4b97fa-e62e-4cd4-b1da-f6d372f93259"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/aad57894-433f-49b2-9882-b30fe3b97105"
     },
     {
       "accessType": "lakefront",
@@ -15185,7 +15270,7 @@
       "petFriendly": false,
       "sleeps": 12,
       "slug": "ce40761c-df20-45be-ae7a-863d82b8c612",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/acd9b4f7-f387-44dc-94f4-6e43df2d7b37"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/0762a574-d1c4-4f2b-8e04-7b070e02a236"
     },
     {
       "accessType": "other",
@@ -15270,7 +15355,7 @@
       "petFriendly": false,
       "sleeps": 10,
       "slug": "d0ef4786-f7cd-443c-925d-86082b865f32",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/8d701314-9c54-468f-bfab-ed42afd0db28"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/913a5d63-dae4-46f8-8835-e399849dbec5"
     },
     {
       "accessType": "lakeaccess",
@@ -15462,6 +15547,23 @@
     {
       "accessType": "other",
       "agency": "taylormade",
+      "baths": 3.0,
+      "beds": 4,
+      "community": "Central Deep Creek Lake",
+      "coordSource": "jsonld",
+      "id": "taylormade-db6562a0-712e-47f8-91b8-71ced3756e06",
+      "lat": 39.523976,
+      "listingURL": "https://deepcreekvacations.com/property/db6562a0-712e-47f8-91b8-71ced3756e06",
+      "lon": -79.33974,
+      "name": "Gnome Where But Here",
+      "petFriendly": true,
+      "sleeps": 12,
+      "slug": "db6562a0-712e-47f8-91b8-71ced3756e06",
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/c355b761-8081-4971-85d0-e12ef6b25ebb"
+    },
+    {
+      "accessType": "other",
+      "agency": "taylormade",
       "baths": 5.0,
       "beds": 5,
       "community": "North Deep Creek Lake",
@@ -15532,7 +15634,7 @@
       "agency": "taylormade",
       "baths": 3.0,
       "beds": 4,
-      "community": "North Deep Creek Lake",
+      "community": "Central Deep Creek Lake",
       "coordSource": "jsonld",
       "id": "taylormade-de04ca24-1ef3-47cd-8edc-159ac0d32a89",
       "lat": 39.524394,
@@ -15542,7 +15644,7 @@
       "petFriendly": false,
       "sleeps": 11,
       "slug": "de04ca24-1ef3-47cd-8edc-159ac0d32a89",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/5c452b8e-ee16-4c9a-ad16-646f420a54d4"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/6cb1eb30-6c71-47ed-8fbf-2561ac2eeff6"
     },
     {
       "accessType": "other",
@@ -15683,7 +15785,7 @@
     {
       "accessType": "lakefront",
       "agency": "taylormade",
-      "baths": 3.0,
+      "baths": 4.0,
       "beds": 3,
       "community": "West Deep Creek Lake",
       "coordSource": "jsonld",
@@ -15780,7 +15882,7 @@
       "petFriendly": false,
       "sleeps": 16,
       "slug": "e38f6f7f-afc6-40d7-ba44-db30cca91cd5",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/2dcd697c-5a41-4fab-97d7-29b1683feddf"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/2251ba0b-dab8-45ea-bd68-5900d5635c4f"
     },
     {
       "accessType": "lakefront",
@@ -15815,23 +15917,6 @@
       "sleeps": 8,
       "slug": "e4570ab8-4d1c-4119-8c01-2dc7281df988",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/cd4f9aaa-369f-4277-b30d-451d77c28e8b"
-    },
-    {
-      "accessType": "lakefront",
-      "agency": "taylormade",
-      "baths": 2.0,
-      "beds": 3,
-      "community": "West Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-e5a2b7dd-0652-4c4b-8b18-217875a7c3ef",
-      "lat": 39.525785,
-      "listingURL": "https://deepcreekvacations.com/property/e5a2b7dd-0652-4c4b-8b18-217875a7c3ef",
-      "lon": -79.358324,
-      "name": "Retro Lake Landing",
-      "petFriendly": true,
-      "sleeps": 8,
-      "slug": "e5a2b7dd-0652-4c4b-8b18-217875a7c3ef",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/62057e52-4448-45fa-8d8c-a51237f9d0a9"
     },
     {
       "accessType": "lakefront",
@@ -15904,7 +15989,7 @@
     {
       "accessType": "lakefront",
       "agency": "taylormade",
-      "baths": 5.0,
+      "baths": 6.0,
       "beds": 6,
       "community": "West Deep Creek Lake",
       "coordSource": "jsonld",
@@ -15916,7 +16001,7 @@
       "petFriendly": false,
       "sleeps": 16,
       "slug": "e8f39016-03ee-48ff-ac4a-4d697c87f4ee",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/c7cf0b11-45a9-4c6a-8ce9-9f4b99ef0f36"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/3d150287-3eec-4b5c-a88a-865fdcdbd195"
     },
     {
       "accessType": "other",
@@ -16016,9 +16101,9 @@
       "lon": -79.374585,
       "name": "Eagle's Landing",
       "petFriendly": true,
-      "sleeps": 12,
+      "sleeps": 14,
       "slug": "ebc2ae3a-8fc0-4e36-a9b5-05326f8a9a8a",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/ce514efd-b84b-422d-813e-74b52483c464"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/534ed5aa-f5ad-4374-85b7-b525e232198b"
     },
     {
       "accessType": "lakefront",
@@ -16089,23 +16174,6 @@
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/d0289fd6-4045-4ac4-a8fe-245a6b78e5dc"
     },
     {
-      "accessType": "other",
-      "agency": "taylormade",
-      "baths": 6.0,
-      "beds": 6,
-      "community": "North Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-efb45a6e-5f73-4fda-823a-0d105e13f662",
-      "lat": 39.5403776,
-      "listingURL": "https://deepcreekvacations.com/property/efb45a6e-5f73-4fda-823a-0d105e13f662",
-      "lon": -79.3873964,
-      "name": "Majestic Manor",
-      "petFriendly": true,
-      "sleeps": 16,
-      "slug": "efb45a6e-5f73-4fda-823a-0d105e13f662",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/5026bb60-2e92-487b-8082-d9b9047df06f"
-    },
-    {
       "accessType": "lakefront",
       "agency": "taylormade",
       "baths": 3.0,
@@ -16118,9 +16186,9 @@
       "lon": -79.35891,
       "name": "A Shore Thing",
       "petFriendly": true,
-      "sleeps": 14,
+      "sleeps": 15,
       "slug": "eff0a244-c593-4b95-9a4e-cb23d15467a1",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/70b96199-2b7e-429d-a734-2e8e0160380f"
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/020ea1e0-8c94-4922-a137-f75c48e89580"
     },
     {
       "accessType": "lakeaccess",
@@ -16210,23 +16278,6 @@
     {
       "accessType": "other",
       "agency": "taylormade",
-      "baths": 2.0,
-      "beds": 3,
-      "community": "West Deep Creek Lake",
-      "coordSource": "jsonld",
-      "id": "taylormade-f23bf544-c7d0-47e0-bb99-0d8911538b6c",
-      "lat": 39.52476,
-      "listingURL": "https://deepcreekvacations.com/property/f23bf544-c7d0-47e0-bb99-0d8911538b6c",
-      "lon": -79.34174,
-      "name": "Views & Brews",
-      "petFriendly": true,
-      "sleeps": 10,
-      "slug": "f23bf544-c7d0-47e0-bb99-0d8911538b6c",
-      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/9f330ec1-0d5b-4b98-ad7a-d7bb54a38b48"
-    },
-    {
-      "accessType": "other",
-      "agency": "taylormade",
       "baths": 4.0,
       "beds": 3,
       "community": "North Deep Creek Lake",
@@ -16240,6 +16291,23 @@
       "sleeps": 8,
       "slug": "f2c75c20-9836-4402-bd3d-10abdb444791",
       "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/ce4f952a-521d-4025-9680-bc5b83f1f21e"
+    },
+    {
+      "accessType": "lakefront",
+      "agency": "taylormade",
+      "baths": 2.0,
+      "beds": 3,
+      "community": "North Deep Creek Lake",
+      "coordSource": "jsonld",
+      "id": "taylormade-f3c690a9-9867-4820-b8a1-b428b06759e7",
+      "lat": 39.529078,
+      "listingURL": "https://deepcreekvacations.com/property/f3c690a9-9867-4820-b8a1-b428b06759e7",
+      "lon": -79.34448,
+      "name": "The Blue Gill",
+      "petFriendly": true,
+      "sleeps": 8,
+      "slug": "f3c690a9-9867-4820-b8a1-b428b06759e7",
+      "thumbnailURL": "https://img.trackhs.com/2880x/https://track-pm.s3.amazonaws.com/deepcreekvacations/image/9d4addcf-0db5-4fb2-ac4c-a0f9cb47d197"
     },
     {
       "accessType": "other",
@@ -16303,7 +16371,7 @@
       "lat": 39.542588,
       "listingURL": "https://deepcreekvacations.com/property/f7e76f00-808c-42dd-abea-6eb925ed4237",
       "lon": -79.373131,
-      "name": "John's Place",
+      "name": "Right at Home",
       "petFriendly": true,
       "sleeps": 10,
       "slug": "f7e76f00-808c-42dd-abea-6eb925ed4237",
